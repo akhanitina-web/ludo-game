@@ -1,0 +1,162 @@
+You are a senior mobile game UI/UX designer and React Native (Expo) developer.
+Redesign the main lobby screen UI of my mobile game “Ludo Nova Online”.
+CRITICAL RULE
+Use ONLY this image as the design reference
+attached_assets/Main_Screen_1774586750048.jpeg
+Ignore all other UI images or layouts in the project.
+Do NOT analyze or copy from:
+game_screenshot.png
+lobby_vs_ai_full.png
+game_fullpage.png
+any other UI screenshots
+Only use the provided Main_Screen_1774586750048.jpeg.
+VERY IMPORTANT — DELETE CURRENT LAYOUT
+The current lobby UI implementation is incorrect.
+Before implementing the new UI:
+Completely remove the current lobby layout.
+Delete all existing JSX structure for the lobby screen.
+Remove old spacing, containers, and layout logic.
+Rebuild the lobby screen from scratch based only on the reference image.
+Do NOT attempt to patch or modify the old UI.
+Create a fresh clean layout.
+MOBILE SCREEN REQUIREMENT
+This UI must be built for mobile screens only.
+Design for viewport size:
+Width: 360px – 390px
+Height: 780px – 844px
+Do NOT design for desktop screens.
+Ensure the UI fits entirely within a mobile screen.
+PREVENT CUT OFF CONTENT
+The current UI problem is that the bottom section gets cut off.
+Ensure the following sections are fully visible:
+• Daily Reward
+• Spin Wheel
+• Wins
+• Matches
+• Win Rate
+Add bottom padding of at least 32px.
+If necessary, place the screen inside a scrollable container so nothing gets hidden.
+SCREEN STRUCTURE (STRICT ORDER)
+Follow this exact vertical order.
+HEADER BAR
+Left side:
+Player avatar
+Player name
+Right side:
+Coin balance capsule
+Settings icon
+Design:
+Coin inside rounded capsule
+Gold gradient
+Coin icon
+Settings icon inside circular glow button.
+TITLE AREA
+Centered layout:
+Crown icon
+LUDO NOVA
+ONLINE
+Design:
+Gold gradient text
+Soft glow
+Subtle shadow
+Add a small shimmer animation across the title.
+HERO BOARD SECTION
+Below the title place a large premium Ludo board graphic.
+Requirements:
+• centered
+• glossy tokens
+• realistic dice
+• subtle glow behind board
+The board should act as the visual centerpiece of the screen.
+It must be large but still leave space for buttons below.
+MAIN GAME MODE BUTTONS
+Stack four buttons vertically:
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+Each button must include:
+Icon
+Title
+Subtitle
+Right arrow
+Subtitles:
+Play Online
+Match with players worldwide
+VS AI
+Challenge computer opponents
+Local Multiplayer
+Play with friends on one device
+Private Room
+Create or join using room code
+Button style:
+Rounded corners
+Gradient backgrounds
+Soft glow edges
+Shadow depth
+Buttons scale slightly when tapped.
+SECONDARY NAVIGATION ROW
+Below the buttons add three circular navigation icons:
+Leaderboard
+Store
+Profile
+Each item includes:
+Circular icon
+Text label below icon.
+Spacing must be even.
+REWARD SECTION
+Below navigation create two cards:
+Daily Reward
+Spin Wheel
+Design:
+Rounded cards
+Gold glowing border
+Icon + text
+Daily Reward card may have sparkles.
+Spin Wheel icon rotates slowly.
+Cards must appear side-by-side.
+PLAYER STATS SECTION
+At the bottom add three stat boxes:
+Wins
+Matches
+Win Rate
+Each card contains:
+Icon
+Number
+Label
+Ensure this section remains visible and is not cut off.
+SPACING RULES
+Maintain balanced vertical spacing.
+Header → Title = 16px
+Title → Board = 18px
+Board → Buttons = 22px
+Between buttons = 14px
+Buttons → Navigation = 20px
+Navigation → Rewards = 18px
+Rewards → Stats = 20px
+Bottom padding = 32px
+COLOR STYLE
+Background gradient:
+#0a1f44 → #081633
+Panels:
+Royal blue gradient
+Accent color:
+Gold (#ffd700)
+Glow highlight:
+Light cyan (#00d2ff)
+Use soft shadows and glow effects.
+MICRO ANIMATIONS
+Add lightweight UI animations:
+Buttons scale on tap
+Coin sparkle animation
+Crown shimmer animation
+Spin wheel slow rotation
+Soft glow behind board.
+Animations must remain lightweight for mobile performance.
+FINAL GOAL
+The final lobby UI should look like a premium Play Store mobile game menu.
+The layout must:
+• match the reference image hierarchy
+• fit inside a mobile screen
+• maintain proper spacing
+• never cut off bottom sections

@@ -1,0 +1,319 @@
+Analyze the entire Ludo game project and upgrade it into a complete professional mobile game.
+
+Do not partially modify the code. Improve the entire project architecture if needed.
+
+Use the uploaded reference images for the UI, board, tokens, and dice as the visual style guide.
+
+The final game must look like a modern commercial Ludo game.
+
+---
+
+GAME NAME
+
+Rename the game everywhere to:
+
+Ludo Empire
+
+Remove all old names like:
+
+Royal Ludo
+Ludo Master Pro
+
+Update:
+
+• splash screen
+• header title
+• metadata
+• app title
+
+---
+
+UI DESIGN (MATCH REFERENCE IMAGE)
+
+Rebuild the interface to match the uploaded reference.
+
+Use:
+
+• bright blue gradient background
+• glowing UI cards
+• colorful icons
+• rounded buttons
+• soft shadows
+
+The UI must look vibrant and premium.
+
+Remove the plain dark black interface.
+
+---
+
+MAIN MENU
+
+Create a polished main screen.
+
+Top section:
+
+• crown icon
+• Ludo Empire title
+• player avatar
+• coin balance
+
+Main buttons:
+
+• Play Online
+• VS AI
+• Local Multiplayer
+• Private Room
+
+Bottom navigation:
+
+• Leaderboard
+• Store
+• Profile
+• Settings
+
+Below that add large cards:
+
+• Daily Reward
+• Spin Wheel
+
+---
+
+BOARD DESIGN
+
+Generate a premium glossy board inspired by the uploaded board reference.
+
+Board features:
+
+• red blue green yellow zones
+• gold border
+• rounded tiles
+• safe spot stars
+• direction arrows
+
+Board resolution:
+
+2048x2048 minimum.
+
+---
+
+BOARD LAYOUT
+
+Fix layout so:
+
+• board fills 75–80% of the screen
+• board perfectly centered
+• minimal empty space
+
+---
+
+TOKENS
+
+Use uploaded pawn references.
+
+Create glossy tokens:
+
+• red pawn
+• blue pawn
+• green pawn
+• yellow pawn
+
+Ensure tokens:
+
+• render above board layer
+• start inside home circles
+• move correctly on tiles
+
+Animations:
+
+• slide movement
+• bounce on landing
+• glow when selectable
+
+---
+
+DICE
+
+Create premium dice.
+
+Style:
+
+• glossy white cube
+• black dots
+• rounded edges
+
+Position:
+
+bottom right of board.
+
+Animation:
+
+• dice roll animation
+• bounce after roll
+
+---
+
+GAMEPLAY RULES
+
+Implement proper Ludo rules.
+
+• roll 6 to release token
+• capture opponent tokens
+• safe star tiles protect tokens
+• reaching home completes token
+• first player to finish all tokens wins
+
+---
+
+MULTIPLAYER (PHOTON)
+
+Replace current broken WebSocket server with Photon multiplayer.
+
+Use Photon Realtime SDK.
+
+Implement:
+
+• quick matchmaking
+• private rooms
+• room code joining
+• player synchronization
+• turn synchronization
+
+Players should connect reliably worldwide.
+
+---
+
+AI SYSTEM
+
+If matchmaking does not find players within 10 seconds:
+
+Add AI bots automatically.
+
+Bots must:
+
+• roll dice
+• move tokens
+• follow rules
+
+---
+
+COIN SYSTEM
+
+Implement a coins economy.
+
+Coins are used for:
+
+• entering matches
+• buying themes
+• spin wheel rewards
+
+Players earn coins through:
+
+• winning matches
+• daily rewards
+• watching ads
+
+---
+
+DAILY REWARD
+
+Add daily reward system.
+
+Players receive increasing coins each day.
+
+Example:
+
+Day 1 → 100 coins
+Day 2 → 200 coins
+Day 3 → 300 coins
+
+---
+
+SPIN WHEEL
+
+Add spin wheel feature.
+
+Possible rewards:
+
+• coins
+• bonus dice rolls
+• boosters
+
+---
+
+ADS (ADMOB)
+
+Integrate Google AdMob.
+
+Implement:
+
+Banner ads
+
+Display at bottom of menus.
+
+Interstitial ads
+
+Show after matches.
+
+Rewarded ads
+
+Players watch ads to earn coins.
+
+Example:
+
+Watch ad → receive 100 coins.
+
+---
+
+DATABASE (FIREBASE)
+
+Use Firebase for player data.
+
+Store:
+
+• player profile
+• coin balance
+• win stats
+• leaderboard
+
+Ensure data persists across sessions.
+
+---
+
+ANIMATIONS
+
+Add smooth game animations.
+
+• dice rolling
+• token movement
+• capture effect
+• victory celebration
+
+---
+
+ERROR FIXES
+
+Fix current errors including:
+
+6000ms timeout exceeded
+
+Ensure the game runs smoothly.
+
+---
+
+FINAL RESULT
+
+The final game must include:
+
+• colorful premium UI
+• glossy Ludo board
+• visible tokens
+• animated dice
+• Photon multiplayer
+• AI bots fallback
+• coins system
+• daily reward
+• spin wheel
+• AdMob ads
+• Firebase data storage
+
+The result must look like a polished Play Store mobile game.

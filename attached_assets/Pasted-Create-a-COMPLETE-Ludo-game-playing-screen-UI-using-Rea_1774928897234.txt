@@ -1,0 +1,188 @@
+Create a COMPLETE Ludo game playing screen UI using React Native (or web equivalent).
+
+IMPORTANT:
+Use the ATTACHED Ludo board image as STRICT BASE REFERENCE.
+
+DO NOT modify:
+
+- Grid structure
+- Tile positions
+- Tile count
+- Layout proportions
+
+You are ONLY allowed to enhance visuals, NOT structure.
+
+---
+
+1. MAIN LAYOUT
+
+---
+
+- Use a vertical container (flex: 1)
+- Background: dark blue gradient (#0B1A2A to #102A43)
+
+---
+
+2. TOP BAR
+
+---
+
+- Left: circular player avatar
+- Center: Player name
+- Right: coin display + settings button
+
+COINS:
+
+- Show coin icon + number
+- Add small "+" button
+- Coins must update dynamically (state-based)
+
+SETTINGS:
+
+- Gear icon clickable
+- Opens modal:
+  - Sound ON/OFF
+  - Exit Game
+
+---
+
+3. GAME BOARD (CENTER)
+
+---
+
+- Perfect square (aspectRatio: 1)
+- Width: 90% of screen
+- Center aligned
+
+BOARD SOURCE:
+
+- Use ATTACHED IMAGE directly
+
+STRICT RULES:
+
+- DO NOT stretch or resize incorrectly
+- DO NOT redraw grid
+- DO NOT change alignment
+
+ONLY APPLY:
+
+- Soft glow effect around board
+- Subtle shadow (depth)
+- Rounded golden outer border
+
+---
+
+4. PLAYER POSITIONS (VERY IMPORTANT)
+
+---
+
+Place players around board using absolute positioning:
+
+- TOP CENTER → Player 2
+- LEFT CENTER → Player 3
+- RIGHT CENTER → Player 4
+- BOTTOM CENTER → YOU (Player 1)
+
+Each player panel includes:
+
+- Circular avatar
+- Player name
+- Coins / score
+- Active player highlight (glow ring or border)
+
+---
+
+5. TOKENS (GAME PIECES)
+
+---
+
+- Circular tokens (Red, Green, Yellow, Blue)
+- Add:
+  - soft shadow
+  - slight 3D effect
+
+ANIMATION:
+
+- Smooth movement using translate
+- Scale up slightly when selected
+
+---
+
+6. DICE SYSTEM 🎲
+
+---
+
+ONLY ONE DICE visible
+
+POSITION:
+
+- Bottom center (default)
+- OR move near active player dynamically
+
+LOGIC:
+
+- Tap dice → trigger roll animation
+- Animation: rotate + slight bounce
+- Generate random number (1–6)
+- Display result clearly
+
+---
+
+7. TURN SYSTEM
+
+---
+
+- Highlight current player
+- Show "Your Turn" / "Opponent Turn"
+- Disable dice if not active player
+
+---
+
+8. ANIMATIONS (STRICT RULES)
+
+---
+
+USE ONLY:
+✔ transform: scale (max 1.05)
+✔ transform: translate
+✔ opacity
+
+DO NOT USE:
+✖ height / width animation
+✖ flex changes
+✖ layout-shifting animations
+
+---
+
+9. SAFE AREA & SPACING
+
+---
+
+- Respect notch (SafeAreaView)
+- Add top padding
+- Keep bottom spacing for dice
+- Ensure no overlap with board
+
+---
+
+10. PERFORMANCE OPTIMIZATION
+
+---
+
+- Board must be static (no re-render)
+- Use absolute positioning for players
+- Keep animations lightweight
+
+---
+
+FINAL RESULT
+
+- Premium mobile game UI (Ludo King style)
+- Pixel-perfect layout
+- No broken alignment
+- Smooth animations
+- Fully playable structure preserved
+
+CRITICAL:
+The attached image defines gameplay structure.
+DO NOT alter it under any condition.

@@ -1,0 +1,185 @@
+STOP improving the existing UI.
+
+The current UI is wrong and must be replaced.
+
+Completely rebuild the UI layer of the game.
+
+IMPORTANT:
+Do NOT keep the current black layout.
+Create a new layout that matches the reference images I uploaded.
+
+---
+
+GLOBAL THEME
+
+Replace the current dark theme.
+
+Use a modern mobile game style:
+
+background:
+blue gradient
+#0f2a5f -> #1f4fa3
+
+add glowing particles or subtle light effects.
+
+---
+
+HOME SCREEN
+
+Rebuild the entire home screen.
+
+Top section:
+
+gold crown icon
+
+title text:
+
+Ludo Nova
+
+subtitle:
+
+ONLINE
+
+gold gradient text
+
+---
+
+PLAYER CARD
+
+Show:
+
+avatar image
+player name
+coin balance
+
+If avatar image is missing show default player avatar.
+
+Avatar must appear inside the circle.
+
+---
+
+MENU BUTTONS
+
+Create large glowing cards.
+
+Buttons:
+
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+
+Each card must contain:
+
+icon
+title
+subtitle
+
+Example:
+
+Play Online
+Match with players worldwide
+
+---
+
+BOTTOM FEATURES
+
+Add 2 big cards:
+
+Daily Reward
+Spin Wheel
+
+Both give coins.
+
+---
+
+BOTTOM NAVIGATION
+
+Leaderboard
+Store
+Profile
+Settings
+
+---
+
+GAME SCREEN
+
+The board must be replaced.
+
+Current board is incorrect.
+
+Use the board image provided by the user.
+
+Board must:
+
+fill center area
+have golden border
+have bright colors
+look 3D style
+
+---
+
+TOKENS
+
+Use the pawn images provided by the user.
+
+Ensure tokens:
+
+spawn inside home circle
+move correctly
+animate smoothly
+
+Colors:
+
+red
+blue
+green
+yellow
+
+---
+
+DICE
+
+Replace the dice with a 3D dice style.
+
+Dice must:
+
+appear bottom right
+animate when rolled
+show correct value
+
+---
+
+NETWORK ERROR
+
+Fix the 6000ms timeout error.
+
+Ensure multiplayer server connects correctly.
+
+If no player found in 10 seconds:
+
+add AI bots automatically.
+
+---
+
+PERFORMANCE
+
+Ensure UI components re-render correctly.
+
+Old components must be removed.
+
+---
+
+FINAL RESULT
+
+The new UI must visually match the images provided.
+
+Required:
+
+bright UI
+premium game style
+large board
+visible tokens
+animated dice
+
+Do NOT keep the previous black UI layout.

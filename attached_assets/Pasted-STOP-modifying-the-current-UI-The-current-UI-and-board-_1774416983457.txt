@@ -1,0 +1,239 @@
+STOP modifying the current UI.
+
+The current UI and board layout are still incorrect.
+
+Rebuild the layout to MATCH the reference design exactly.
+
+Use the attached UI reference image as the visual guide.
+
+---
+
+HOME SCREEN DESIGN (IMPORTANT)
+
+The home screen must look exactly like the reference image.
+
+Background:
+
+Deep blue gradient
+
+#041a3d → #0b3d91
+
+Add soft glowing particles.
+
+---
+
+TITLE AREA
+
+Top center:
+
+Gold crown icon
+
+Text:
+
+Ludo Nova
+
+Below text:
+
+ONLINE
+
+Use gold gradient text.
+
+Add glow effect.
+
+---
+
+PLAYER CARD
+
+The player card must match the reference UI.
+
+Layout:
+
+Avatar circle (left)
+
+Player name
+
+Star rating row
+
+Coin badge on right
+
+Coins must show gold coin icon.
+
+If no avatar exists show a default avatar.
+
+---
+
+GAME MODE BUTTONS
+
+Create glowing rounded cards like the reference UI.
+
+Cards must be stacked vertically.
+
+Each card must contain:
+
+Icon
+Title
+Subtitle
+
+Cards:
+
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+
+Style:
+
+Rounded corners
+Glass morphism
+Soft glow border
+Drop shadow
+
+---
+
+BOTTOM SECTION
+
+Two cards:
+
+Daily Reward (gold card)
+
+Spin Wheel (blue glowing card)
+
+Cards must be large and centered.
+
+---
+
+BOTTOM NAVIGATION
+
+Add icons:
+
+Leaderboard
+Store
+Profile
+Settings
+
+Icons must glow softly.
+
+---
+
+GAME SCREEN LAYOUT
+
+The board layout is currently wrong.
+
+Fix the board layout.
+
+1. Remove the white container behind the board image.
+
+2. The board image already has a border so DO NOT wrap it inside another box.
+
+3. Increase board size.
+
+Board must use:
+
+90% of screen width.
+
+Maintain square ratio.
+
+4. Center the board.
+
+5. Reduce top padding.
+
+The board should occupy most of the screen like commercial Ludo games.
+
+---
+
+BOARD IMAGE
+
+Use this board image only:
+
+attached_assets/Board2_1774415402279.jpeg
+
+Do NOT generate a board.
+
+Do NOT draw a grid.
+
+Only render the board image.
+
+---
+
+TOKENS
+
+Use the uploaded tokens.
+
+Blue token
+Red token
+Green token
+Yellow token
+
+Tokens must appear inside their home circles.
+
+Add smooth movement animation.
+
+---
+
+DICE
+
+Use a white dice cube with animated roll.
+
+Place dice in the bottom right corner.
+
+Add bounce animation when rolled.
+
+---
+
+PLAYER PANELS
+
+Bottom of screen must show:
+
+Player 1
+Player 2
+
+Include token counters.
+
+---
+
+GAME BACKGROUND
+
+Game screen background must match the home screen gradient.
+
+#041a3d → #0b3d91
+
+---
+
+MULTIPLAYER
+
+Keep existing multiplayer system.
+
+Play Online should search for players.
+
+If no players found in 10 seconds add AI bots.
+
+---
+
+COIN SYSTEM
+
+Coins increase on win.
+
+Daily reward adds coins.
+
+Spin wheel gives coins.
+
+---
+
+ADS
+
+Keep AdMob placeholders:
+
+Rewarded ads
+Interstitial ads
+
+---
+
+FINAL RESULT
+
+The UI must visually match the reference Royal Ludo UI.
+
+The board must be large and centered.
+
+There must be no white container around the board.
+
+The app should look like a professional mobile Ludo game.

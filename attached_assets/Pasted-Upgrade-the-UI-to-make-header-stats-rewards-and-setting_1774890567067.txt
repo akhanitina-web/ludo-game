@@ -1,0 +1,149 @@
+Upgrade the UI to make header, stats, rewards, and settings fully dynamic and interactive. Do NOT change hero image or button images.
+
+---
+
+HEADER (DYNAMIC COINS + SETTINGS)
+
+Replace header image with:
+
+<div class="header">
+  <div class="player">
+    <img src="avatar.png" class="avatar"/>
+    <span>Player</span>
+  </div>  <div class="coins">
+    <img src="coin_icon.png" class="coinIcon"/>
+    <span id="coinCount">1725</span>
+  </div><button class="settingsBtn">⚙️</button>
+
+</div>.header {
+width: 100%;
+max-width: 420px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 8px 12px;
+color: white;
+}
+
+.player {
+display: flex;
+align-items: center;
+gap: 6px;
+}
+
+.avatar {
+width: 28px;
+height: 28px;
+border-radius: 50%;
+}
+
+.coins {
+display: flex;
+align-items: center;
+gap: 5px;
+font-weight: bold;
+}
+
+.coinIcon {
+width: 18px;
+}
+
+.settingsBtn {
+background: none;
+border: none;
+font-size: 18px;
+color: white;
+cursor: pointer;
+}
+
+---
+
+STATS (DYNAMIC)
+
+Replace stats image with:
+
+<div class="stats">
+  <div>🏆 <span id="wins">45</span><br/>Wins</div>
+  <div>📊 <span id="matches">92</span><br/>Matches</div>
+  <div>📈 <span id="winrate">49%</span><br/>Win Rate</div>
+</div>.stats {
+width: 95%;
+display: flex;
+justify-content: space-around;
+color: white;
+text-align: center;
+font-size: 14px;
+margin-bottom: 10px;
+}
+
+---
+
+REWARDS (WITH TIMER)
+
+Replace reward timing with:
+
+<div class="rewardBox">
+  <span>Daily Reward</span>
+  <span id="timer">06:12</span>
+</div>.rewardBox {
+color: white;
+text-align: center;
+font-size: 14px;
+}
+
+---
+
+FUNCTIONALITY (JAVASCRIPT)
+
+<script>
+
+/// COINS STORAGE
+let coins = localStorage.getItem("coins") || 1725;
+document.getElementById("coinCount").innerText = coins;
+
+/// SETTINGS BUTTON
+document.querySelector(".settingsBtn").onclick = () => {
+  alert("Settings Opened");
+};
+
+/// STATS STORAGE
+let wins = localStorage.getItem("wins") || 45;
+let matches = localStorage.getItem("matches") || 92;
+
+document.getElementById("wins").innerText = wins;
+document.getElementById("matches").innerText = matches;
+
+let winrate = Math.floor((wins / matches) * 100) + "%";
+document.getElementById("winrate").innerText = winrate;
+
+/// TIMER
+let time = 6 * 60 + 12;
+
+setInterval(() => {
+  if (time > 0) {
+    let min = Math.floor(time / 60);
+    let sec = time % 60;
+    document.getElementById("timer").innerText =
+      min + ":" + (sec < 10 ? "0" : "") + sec;
+    time--;
+  }
+}, 1000);
+
+</script>---
+
+IMPORTANT RULES
+
+- Remove stats image completely
+- Remove header image completely
+- Keep hero image as it is
+- Keep buttons as images
+- No duplicate UI
+- No overlapping
+
+FINAL RESULT:
+
+- Coins update dynamically
+- Stats update dynamically
+- Timer counts down
+- Settings button clickable
+- UI still looks clean and premium

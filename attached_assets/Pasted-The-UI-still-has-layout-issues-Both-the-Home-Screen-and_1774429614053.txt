@@ -1,0 +1,130 @@
+The UI still has layout issues.
+
+Both the Home Screen and Game Screen must be rebuilt to correctly respect the safe area and layout proportions.
+
+Do not patch the existing layout.
+
+Rebuild the layout containers cleanly.
+
+---
+
+HOME SCREEN FIX
+
+Problem:
+The crown logo and title are partially hidden under the phone notch.
+
+Fix:
+
+Use SafeAreaView as the root container.
+
+Structure:
+
+SafeAreaView
+ScrollView
+HeaderContainer
+Crown Logo
+Title "Ludo Nova"
+Player Card
+Game Mode Buttons
+Quick Navigation
+Daily Reward
+Spin Wheel
+Stats Row
+
+Rules:
+
+HeaderContainer must NOT use absolute positioning.
+
+HeaderContainer must have paddingTop from SafeArea.
+
+The crown logo must always appear fully visible below the notch.
+
+If screen height is small allow vertical scrolling instead of clipping content.
+
+---
+
+GAME SCREEN FIX
+
+Current problems:
+
+Board too small
+Black background container behind board
+Tokens misaligned
+Layout proportions incorrect
+
+Rebuild the screen layout:
+
+SafeAreaView
+Header (10%)
+BoardArea (70%)
+BottomUI (20%)
+
+Header:
+
+Pause button left
+"Roll the dice" text center
+Menu button right
+
+---
+
+BOARD IMPLEMENTATION
+
+Delete the current board wrapper container.
+
+Render the board image directly inside BoardArea.
+
+Board rules:
+
+Board width = 90% of screen width.
+
+Maintain square aspect ratio.
+
+Center the board horizontally.
+
+Board container must have:
+
+backgroundColor: 'transparent'
+
+Remove any dark or black background box.
+
+---
+
+TOKENS
+
+Recreate token positioning.
+
+Tokens must be placed relative to board grid coordinates.
+
+Token size = 55–60% of home circle.
+
+Tokens must sit centered inside home circles.
+
+---
+
+DICE
+
+Dice position:
+
+Bottom-right corner inside BottomUI area.
+
+Add roll animation:
+
+shake
+rotate
+bounce
+
+---
+
+FINAL VALIDATION
+
+Verify:
+
+Crown logo fully visible below notch
+Home screen safe area respected
+Bottom stats row visible
+Board fills most of screen
+No black box behind board
+Tokens aligned correctly
+Dice bottom-right
+Only one pause button
+Game layout uses 10% / 70% / 20%

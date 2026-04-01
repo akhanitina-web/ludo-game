@@ -1,0 +1,144 @@
+You are working inside a React Native (Expo) mobile game project.
+Your task is to fix and redesign the lobby screen UI so it matches the provided reference image exactly.
+Reference image:
+attached_assets/Main_Screen_1774586750048.jpeg
+VERY IMPORTANT RULE
+Use ONLY the reference image as the UI blueprint.
+Do NOT redesign the screen.
+Do NOT invent new layouts.
+Do NOT use other UI screenshots in the project.
+Ignore files like:
+game_screenshot.png
+lobby_vs_ai_full.png
+game_fullpage.png
+Only follow the reference main screen image.
+REMOVE CURRENT BOARD IMAGE
+The current UI incorrectly uses a board asset:
+ludo_board_new.jpeg
+This must be removed.
+Steps:
+Delete the board image element completely.
+Remove the code rendering ludo_board_new.jpeg.
+Do NOT generate a new board asset.
+BOARD AREA REQUIREMENT
+Instead of inserting a board image:
+Create a decorative board area that visually matches the reference screen.
+Use:
+• soft glow background
+• decorative board illustration style
+• token icons positioned on corners
+• dice icon
+This area should behave like a hero decoration, not a gameplay board.
+The goal is to visually match the reference UI, not recreate a functional board.
+MOBILE SCREEN REQUIREMENT
+The UI must fit perfectly inside a mobile screen.
+Viewport target:
+Width: 360–390px
+Height: 800–844px
+The screen must not scroll.
+Everything must be visible.
+Remove ScrollView if present.
+LAYOUT STRUCTURE (MATCH REFERENCE)
+Rebuild the screen with this exact order.
+HEADER
+Left side:
+Player avatar
+Player name
+Right side:
+Coin counter
+Settings icon
+Height: 8% screen
+TITLE AREA
+Centered layout:
+Crown icon
+LUDO NOVA
+ONLINE
+Gold gradient text.
+Soft glow effect.
+Height: 10% screen
+HERO DECORATION AREA
+Create a decorative hero section that visually matches the reference.
+Include:
+• decorative board graphic style
+• token icons
+• dice icon
+• glow halo background
+Height: 25–28% screen
+Do not exceed this size.
+GAME MODE BUTTONS
+Four large rounded buttons stacked vertically.
+Order:
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+Button height:
+48–54px
+Spacing between buttons:
+12px
+Buttons must include:
+Icon
+Title
+Subtitle
+Right arrow
+NAVIGATION ROW
+Three circular icons centered:
+Leaderboard
+Store
+Profile
+Icons inside gold bordered circles.
+Height: 8% screen
+REWARD SECTION
+Two cards side-by-side:
+Daily Reward
+Spin Wheel
+Card width:
+45% screen
+Card height:
+70px
+Glow border.
+PLAYER STATS
+Three cards in a row:
+Wins
+Matches
+Win Rate
+Card height:
+60px
+Ensure they remain visible.
+SPACING RULES
+Title → Hero area = 10px
+Hero → Buttons = 14px
+Buttons → Navigation = 16px
+Navigation → Rewards = 12px
+Rewards → Stats = 12px
+Bottom padding = 16px
+COLOR STYLE
+Background:
+Deep navy gradient
+Accent:
+Gold #ffd700
+Glow highlight:
+Light blue #00d2ff
+Use gradients and glow effects similar to the reference.
+MICRO ANIMATIONS
+Add subtle UI animations:
+• crown shimmer
+• button press scale
+• coin sparkle
+• spin wheel slow rotation
+• glow pulse behind hero section
+Animations must remain lightweight.
+FINAL RESULT
+The finished lobby screen should visually match the reference UI almost exactly.
+Focus on:
+• layout
+• spacing
+• section proportions
+• button style
+• visual hierarchy
+Do NOT redesign.
+Simply replicate the reference UI structure.
+REFERENCE IMAGE
+Use only:
+Main_Screen_1774586750048.jpeg
+Ignore all other images.

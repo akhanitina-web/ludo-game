@@ -1,0 +1,154 @@
+Fix my Ludo game UI, visuals, and gameplay rendering properly.
+
+STRICT:
+- Do NOT keep current broken UI
+- Improve and FIX existing components
+- Do NOT create empty players
+- Do NOT use placeholder visuals
+
+================================
+1. FIX PLAYER COUNT (CRITICAL)
+================================
+
+PROBLEM:
+Empty players are showing.
+
+FIX:
+- For 2 players → ONLY 2 players visible
+- For 3 players → ONLY 3 players visible
+- Remove ALL "Empty" placeholders completely
+
+- Player array must match selected count exactly
+- No dummy or ghost players
+
+================================
+2. FIX DICE (VERY IMPORTANT)
+================================
+
+PROBLEM:
+Dice not visible
+
+FIX:
+- Add visible dice component
+
+STYLE:
+- Size: 55px
+- White cube with black dots
+- Rounded corners + shadow
+- Positioned at bottom center OR near active player
+
+LOGIC:
+- Only active player can tap dice
+- Dice must ALWAYS be visible on screen
+- Ensure zIndex above board
+
+================================
+3. FIX TOKENS (MAJOR ISSUE)
+================================
+
+PROBLEM:
+Tokens are tiny dots → looks bad
+
+FIX:
+- Replace dots with proper tokens:
+
+STYLE:
+- Circular pieces (size 18–22px)
+- Glossy / 3D style
+- Border + shadow
+- Bright colors:
+  - Red, Green, Yellow, Blue
+
+POSITION:
+- Must align exactly inside tiles
+- No floating / misalignment
+
+- Each tile center must be used for positioning
+
+================================
+4. FIX BOARD LOOK
+================================
+
+PROBLEM:
+Screen too dark, not colorful
+
+FIX:
+- Brighten entire UI
+- Use gradient background (dark blue → purple)
+- Add glow around board
+
+BOARD:
+- Keep centered
+- Add slight shadow + highlight border
+- Do NOT make it dull
+
+================================
+5. FIX PLAYER UI (TOP & BOTTOM)
+================================
+
+PROBLEM:
+Avatar UI looks broken
+
+FIX:
+- Each player panel should include:
+
+  - Avatar (circle, 40px)
+  - Player color indicator
+  - Turn highlight (glow border)
+  - Name ("You", "Bot 1", etc.)
+
+STYLE:
+- Rounded cards
+- Slight gradient background
+- Active player = glowing border
+
+================================
+6. FIX LAYOUT (IMPORTANT)
+================================
+
+STRUCTURE:
+
+<View style={{ flex: 1 }}>
+
+  TOP PLAYERS (height ~90)
+
+  CENTER BOARD (flex: 1, centered)
+
+  BOTTOM AREA:
+    - Player panels
+    - Dice
+
+</View>
+
+- No overlapping
+- No empty space imbalance
+
+================================
+7. GAME VISUAL QUALITY UPGRADE
+================================
+
+Make UI look like a real mobile game:
+
+- Add shadows
+- Add glow effects
+- Add spacing
+- Use bright colors (NOT dark flat UI)
+- Ensure everything is clearly visible
+
+================================
+EXPECTED RESULT
+================================
+
+- No empty players
+- Dice clearly visible and usable
+- Tokens look like real game pieces (not dots)
+- Board centered and glowing
+- UI colorful and premium
+- Proper player panels
+
+================================
+
+After fixing, explain:
+- What you changed in UI
+- How dice and tokens were fixed
+- How player count issue was resolved

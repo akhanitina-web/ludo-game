@@ -1,0 +1,114 @@
+Upgrade the existing Royal Ludo Online project into a complete production-ready mobile game.
+
+Keep the current UI, gameplay logic, store system, rewards, and profile system, but convert the project into a fully functional multiplayer game with backend services and monetization.
+
+MULTIPLAYER BACKEND
+
+Replace the current AI-based online demo with real multiplayer.
+
+Create a Node.js backend server using WebSockets.
+
+The multiplayer server must support:
+
+• Quick matchmaking
+• Create private room
+• Join room using room code
+• 2–4 player matches
+• Real-time turn synchronization
+• Dice roll validation on server
+• Token movement synchronization
+• Player reconnection if internet disconnects
+• Basic anti-cheat validation
+
+Update the "Play Online" and "Private Room" screens so they connect to the multiplayer server instead of AI bots.
+
+FIREBASE BACKEND
+
+Integrate Firebase services.
+
+Add Firebase Authentication:
+
+• Google login
+• Guest login
+
+Add Firestore database:
+
+• store player profiles
+• store coins and purchases
+• store match history
+• store leaderboard data
+
+Update the leaderboard screen to load real player data from Firebase.
+
+PLAYER DATA
+
+Ensure the following are saved to Firebase:
+
+• player coins
+• avatars owned
+• dice owned
+• boards owned
+• matches played
+• wins
+• win rate
+
+MONETIZATION
+
+Integrate Google AdMob ads.
+
+Add:
+
+• Banner ads on menu screens
+• Interstitial ads after matches
+• Rewarded ads for earning coins
+
+Use placeholder ad IDs:
+
+ADMOB_APP_ID
+ADMOB_BANNER_ID
+ADMOB_INTERSTITIAL_ID
+ADMOB_REWARDED_ID
+
+REWARDS SYSTEM
+
+Ensure these systems update coins correctly:
+
+• Daily rewards
+• Spin wheel
+• Match wins
+• Rewarded ads
+
+GAMEPLAY IMPROVEMENTS
+
+Improve gameplay experience by adding:
+
+• smoother token movement animations
+• better dice roll animation
+• sound effects for dice and token moves
+• victory screen animation
+
+GRAPHICS
+
+Improve the board appearance with a high-quality Ludo board image and better token graphics.
+
+ANDROID BUILD
+
+Add Android build configuration.
+
+The project must support exporting:
+
+• APK file for testing
+• AAB file for Google Play Store upload
+
+Ensure the app runs smoothly on Android devices at 60 FPS.
+
+PLAY STORE PREPARATION
+
+Add required Play Store elements:
+
+• app icon
+• splash screen
+• privacy policy link
+• terms of service placeholder
+
+The final result must be a complete mobile game ready for Play Store deployment with real multiplayer, persistent player accounts, working leaderboard, monetization, and smooth gameplay.

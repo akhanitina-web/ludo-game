@@ -1,0 +1,130 @@
+The UI still renders incorrectly even though checks pass. This means the old layout components are still being used.
+
+Do not patch the existing layout.
+
+Delete and rebuild the Home Screen and Game Screen UI completely.
+
+CRITICAL: remove old containers and wrappers before creating new layout components.
+
+---
+
+STEP 1 — FORCE ANDROID RENDERING
+
+Stop validating UI using React Native Web.
+
+Disable "Simulate on Web".
+
+Switch preview and testing to Android rendering using Expo.
+
+Validate layout for Android devices and Android SafeArea behavior.
+
+---
+
+STEP 2 — HOME SCREEN REBUILD
+
+Rebuild the Home Screen layout from scratch.
+
+Root component must be SafeAreaView.
+
+Structure:
+
+SafeAreaView
+ScrollView
+HeaderSection
+Crown Logo
+Title "Ludo Nova"
+PlayerCard
+GameModeButtons
+QuickNavigation
+DailyRewardCard
+SpinWheelCard
+StatsRow
+
+Rules:
+
+HeaderSection must not use absolute positioning.
+
+Add safe area padding so the crown logo is fully visible below the notch.
+
+Allow vertical scrolling instead of cutting UI.
+
+---
+
+STEP 3 — GAME SCREEN REBUILD
+
+Recreate the Game Screen layout using flex proportions.
+
+Structure:
+
+SafeAreaView
+
+Header (10% height)
+Pause button left
+Game status text center
+Menu button right
+
+BoardArea (70% height)
+Ludo board
+
+BottomUI (20% height)
+Player panels
+Dice button
+
+---
+
+STEP 4 — BOARD
+
+Delete the old board wrapper.
+
+Render the board image directly inside BoardArea.
+
+Rules:
+
+Board width must be 90–92% of screen width.
+
+Maintain square aspect ratio.
+
+Center the board horizontally.
+
+Board container must have backgroundColor: 'transparent'.
+
+Remove any dark or black background box.
+
+---
+
+STEP 5 — TOKENS
+
+Recreate token positioning.
+
+Tokens must be placed relative to board grid coordinates.
+
+Token diameter must be about 55–60% of the home circle.
+
+Tokens must sit exactly in the center of their home circles.
+
+---
+
+STEP 6 — DICE
+
+Place dice in bottom-right corner of BottomUI.
+
+Add roll animation:
+shake
+rotate
+bounce
+
+---
+
+FINAL VALIDATION
+
+Confirm the following visually:
+
+Crown logo fully visible below notch
+Home screen not cut at top
+Board fills most of screen width
+No dark box behind board
+Tokens aligned inside circles
+Dice bottom-right
+Only one pause button
+Layout proportions 10% header / 70% board / 20% bottom
+Preview tested using Android rendering instead of web

@@ -1,0 +1,157 @@
+Fix my Ludo app UI and gameplay issues WITHOUT breaking main menu and board design.
+
+STRICT:
+- DO NOT modify main menu screen
+- DO NOT modify board design
+- DO NOT rebuild entire app
+- ONLY fix VS AI screen, tokens, dice, and game UI polish
+
+================================
+1. RESTORE & IMPROVE VS AI SCREEN
+================================
+
+PROBLEM:
+VS AI screen UI is broken and looks basic.
+
+FIX:
+
+- Restore clean premium layout:
+
+  - Title: "VS AI"
+  - Player count selector (2, 3, 4 buttons in one row)
+  - Player list (Player + Bots with colors)
+  - AI Difficulty buttons (Easy / Medium / Hard)
+  - Large yellow "Start Game" button
+  - "How to Play" section
+
+STYLE:
+- Use gradient blue background
+- Rounded cards
+- Proper spacing and alignment
+- Highlight selected buttons
+- NO flat/basic UI
+
+================================
+2. FIX PLAYER COUNT LOGIC
+================================
+
+PROBLEM:
+2/3 player modes broken or showing wrong players
+
+FIX:
+
+- 2 players → 1 human + 1 bot
+- 3 players → 1 human + 2 bots
+- 4 players → 1 human + 3 bots
+
+- Dynamically update player list
+- REMOVE any "Empty" player slots completely
+
+================================
+3. FIX START GAME NAVIGATION
+================================
+
+- Pass:
+  - player count
+  - AI difficulty
+
+- Navigate correctly to game screen
+
+================================
+4. FIX TOKENS (MAJOR UPGRADE)
+================================
+
+PROBLEM:
+Tokens look like small dots and are misaligned
+
+FIX:
+
+DESIGN:
+- Replace dots with proper Ludo tokens:
+  - Size: 18–22px
+  - Circular with border + shadow
+  - Bright colors (red, green, yellow, blue)
+  - Slight 3D/gloss effect
+
+POSITION:
+- Tokens must:
+  - Be perfectly centered inside each tile
+  - Use grid-based coordinates
+  - NOT float or overlap incorrectly
+
+- Fix alignment math using tile center
+
+================================
+5. FIX DICE (IMPORTANT)
+================================
+
+PROBLEM:
+Dice is not clear or well placed
+
+FIX:
+
+- Make dice clearly visible:
+
+STYLE:
+- Size: ~55px
+- White cube with black dots
+- Rounded corners + shadow
+
+POSITION:
+- Bottom center OR near active player panel
+- Always visible above UI (zIndex)
+
+LOGIC:
+- Only active player can roll
+- Tap triggers dice roll
+
+================================
+6. GAME SCREEN UI POLISH (NO BOARD CHANGE)
+================================
+
+PROBLEM:
+Game screen looks dull / unbalanced
+
+FIX:
+
+- Improve UI around board:
+
+  - Add gradient background (dark blue → purple)
+  - Add glow/shadow around board
+  - Add spacing between sections
+
+- Player panels:
+  - Avatar (circle)
+  - Player color indicator
+  - Active player highlight (glow border)
+
+- Keep board EXACTLY as is (do not modify design)
+
+================================
+7. DO NOT BREAK EXISTING WORK
+================================
+
+STRICT:
+- Do NOT change main menu UI
+- Do NOT change board design
+- Do NOT simplify visuals
+- Only improve and fix broken parts
+
+================================
+EXPECTED RESULT
+================================
+
+- VS AI screen looks premium again
+- Player selection works correctly
+- No empty players
+- Tokens look like real pieces (not dots)
+- Tokens properly aligned
+- Dice clearly visible and usable
+- Game UI looks polished and balanced
+
+================================
+
+After fixing, explain:
+- Token rendering improvement
+- Dice fix
+- Player logic correction

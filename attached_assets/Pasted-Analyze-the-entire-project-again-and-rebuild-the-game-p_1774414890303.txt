@@ -1,0 +1,288 @@
+Analyze the entire project again and rebuild the game properly.
+The previous changes did NOT apply correctly.
+
+Follow these instructions exactly.
+
+---
+
+APP NAME
+
+Change the game name everywhere to:
+
+Ludo Nova Online
+
+Update:
+
+• App title
+• Splash screen
+• Home screen header
+• Package name if needed
+
+---
+
+IMPORTANT RULE
+
+Use the images I attached as the exact visual reference.
+
+The UI, board, tokens and dice must look like the attached images.
+
+Do NOT keep the old dark boring UI.
+
+---
+
+HOME SCREEN UI
+
+Redesign the home screen to look premium like modern Ludo games.
+
+Background:
+
+• Blue gradient background
+• subtle glowing particles
+• premium mobile game style
+
+Header:
+
+• crown icon above title
+• title text "Ludo Nova"
+• gold gradient text
+
+Player card:
+
+Show
+
+• player avatar
+• player name
+• coins balance
+
+If avatar is missing show default avatar image.
+
+---
+
+MAIN MENU BUTTONS
+
+Create these buttons exactly like modern Ludo games:
+
+1. Play Online
+2. VS AI
+3. Local Multiplayer
+4. Private Room
+
+Each button should have:
+
+• colorful icon
+• rounded glowing card
+• smooth animation
+
+---
+
+BOTTOM SECTION
+
+Add two cards:
+
+Daily Reward
+Spin Wheel
+
+Each should reward coins.
+
+---
+
+BOTTOM NAVIGATION
+
+Add navigation icons:
+
+Leaderboard
+Store
+Profile
+Settings
+
+---
+
+GAME SCREEN
+
+Fix the board layout.
+
+Current board is small and ugly.
+
+Board must be:
+
+• centered
+• larger
+• with gold frame
+• high quality
+
+Use the board image I attached.
+
+Board must show:
+
+Red
+Blue
+Green
+Yellow zones
+
+---
+
+TOKENS
+
+Fix tokens.
+
+Tokens must:
+
+• use the pawn images I attached
+• be clearly visible
+• spawn inside home circle
+
+Colors:
+
+Red tokens
+Blue tokens
+Green tokens
+Yellow tokens
+
+Tokens must animate when moving.
+
+---
+
+DICE
+
+Replace the current dice.
+
+Use the dice style from the reference image.
+
+Dice should:
+
+• appear bottom right
+• animate when rolling
+• show correct result
+
+---
+
+GAMEPLAY RULES
+
+Implement proper Ludo rules:
+
+• need 6 to release token
+• tokens move clockwise
+• landing on opponent sends them back
+• safe star tiles protected
+• reaching home counts score
+
+---
+
+MULTIPLAYER
+
+Fix multiplayer completely.
+
+The current server error must be removed.
+
+Implement:
+
+WebSocket multiplayer with bot fallback.
+
+Flow:
+
+1. Player presses Play Online
+2. Searching animation appears
+3. If player found -> join room
+4. If no player in 10 seconds -> add AI bots
+
+Private Room:
+
+Allow player to create room code and share with friend.
+
+---
+
+AI PLAYER
+
+Add AI opponents that:
+
+• roll dice automatically
+• move tokens logically
+• avoid unsafe moves
+
+---
+
+COIN SYSTEM
+
+Add coins system.
+
+Coins used for:
+
+• entry fee
+• rewards
+
+Rewards:
+
+Win match -> coins
+Daily reward -> coins
+Spin wheel -> coins
+
+Store:
+
+Allow buying coins.
+
+---
+
+ADS
+
+Integrate AdMob.
+
+Ads needed:
+
+Rewarded Ad
+
+Use rewarded ad for:
+
+• double coins reward
+• extra spin
+
+Interstitial Ad
+
+Show after matches occasionally.
+
+---
+
+ANIMATIONS
+
+Add smooth animations:
+
+• dice roll animation
+• token movement animation
+• victory celebration
+• button press animation
+
+---
+
+SOUND
+
+Add sound effects:
+
+• dice roll
+• token move
+• capture
+• victory
+
+---
+
+PERFORMANCE
+
+Optimize everything.
+
+Game must run smoothly on mobile.
+
+---
+
+FINAL RESULT
+
+After finishing:
+
+The game must visually match the images I attached.
+
+• premium UI
+• large colorful board
+• visible tokens
+• animated dice
+• working multiplayer
+• coins system
+• ads system
+
+Do not leave any part incomplete.

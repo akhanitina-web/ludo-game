@@ -1,0 +1,348 @@
+Continue development from the current checkpoint of the Royal Ludo Online project.
+
+Do NOT restart the project and do NOT remove the existing gameplay logic, multiplayer structure, bot logic, or Firebase integration.
+
+The goal is to transform the current prototype into a visually attractive, professional mobile game ready for Play Store.
+
+Fix layout, improve UI, redesign the board, repair the multiplayer server, and make the game feel polished.
+
+--------------------------------
+1. FIX SCREEN LAYOUT
+--------------------------------
+
+The current layout looks empty and poorly balanced.
+
+Redesign the gameplay screen so it follows this structure:
+
+TOP AREA
+• small top bar
+• turn indicator centered
+• pause/settings icon
+
+CENTER AREA
+• large Ludo board occupying 75–80% of screen width
+• board perfectly centered
+• board must scale properly on all phone sizes
+
+BOTTOM AREA
+• player panels
+• dice button
+• token indicators
+
+Remove excessive empty space.
+
+Ensure the board is the main focus.
+
+--------------------------------
+2. CREATE A PREMIUM LUDO BOARD
+--------------------------------
+
+Replace the current flat board with a high-quality modern board.
+
+Generate a new board image with these requirements:
+
+Resolution: minimum 2048x2048
+
+Design:
+
+• bright vibrant colors
+• red, blue, green, yellow quadrants
+• glossy tiles
+• subtle shadows
+• safe spot star icons
+• directional arrows
+
+The board should look modern and premium but not copy any existing Ludo games.
+
+Center design:
+
+• stylized geometric crown/star symbol
+• gold accent
+• matches “Royal” theme
+
+Add subtle lighting around the board edges.
+
+--------------------------------
+3. IMPROVE TOKENS
+--------------------------------
+
+Current tokens look basic.
+
+Replace them with modern tokens:
+
+• glossy 3D appearance
+• smooth gradient shading
+• subtle reflection highlight
+• soft drop shadow
+
+Colors:
+
+• red
+• blue
+• green
+• yellow
+
+Animations:
+
+• slide animation when moving
+• small bounce when landing
+• capture animation effect
+• glowing ring when token can move
+
+--------------------------------
+4. PREMIUM DICE DESIGN
+--------------------------------
+
+Replace the dice with a better one:
+
+• glossy white 3D dice
+• black dots
+• smooth roll animation
+• rotation before landing
+• slight bounce when stopping
+
+Dice should feel responsive and satisfying.
+
+--------------------------------
+5. GAMEPLAY ANIMATIONS
+--------------------------------
+
+Add smooth animations:
+
+• token movement path animation
+• bounce on landing
+• capture flash effect
+• crown glow when winning
+• confetti and fireworks victory animation
+
+Animations should use easing for smooth motion.
+
+--------------------------------
+6. REMOVE BORING DARK UI
+--------------------------------
+
+The current UI is too dark and plain.
+
+Replace the black UI with a modern gradient theme.
+
+Use:
+
+Background:
+• deep blue gradient
+• subtle texture
+
+Buttons:
+• bright rounded buttons
+• soft glow
+• shadow elevation
+
+Menu cards:
+• glass style panels
+• rounded corners
+• subtle highlight
+
+Ensure the UI looks colorful and lively.
+
+--------------------------------
+7. IMPROVE MAIN MENU
+--------------------------------
+
+Redesign the main menu layout:
+
+Logo at top:
+
+ROYAL LUDO
+with crown icon
+
+Buttons:
+
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+
+Each button should have:
+
+• colorful icon
+• glowing highlight
+• hover/press animation
+
+Below add:
+
+• leaderboard
+• store
+• profile
+• settings
+
+--------------------------------
+8. FIX MULTIPLAYER SERVER
+--------------------------------
+
+Currently multiplayer shows:
+
+“Could not connect to server”.
+
+Fix the Node.js WebSocket server so it runs correctly.
+
+Ensure:
+
+• server starts automatically
+• correct WebSocket URL used
+• client reconnect logic implemented
+• quick matchmaking works
+• private room creation works
+
+Players should be able to:
+
+• create room
+• join room
+• play in real time
+
+--------------------------------
+9. BOT FALLBACK
+--------------------------------
+
+If no players are found in matchmaking:
+
+• automatically add AI bots
+• bots should simulate thinking delay
+• bots should behave like real players
+
+--------------------------------
+10. IMPROVE AI
+--------------------------------
+
+Improve AI decision logic:
+
+• prioritize capturing opponents
+• avoid unsafe tiles
+• choose optimal moves
+
+Difficulty levels:
+
+Easy
+Medium
+Hard
+
+--------------------------------
+11. FIREBASE INTEGRATION
+--------------------------------
+
+Ensure Firebase works properly:
+
+Authentication:
+• Google login
+• guest login
+
+Database:
+• player profile
+• coins
+• owned skins
+• match history
+
+--------------------------------
+12. COIN SYSTEM
+--------------------------------
+
+Coins should be securely stored in Firebase.
+
+Coins used for:
+
+• room entry
+• store purchases
+• rewards
+
+Prevent client side coin editing.
+
+--------------------------------
+13. LEADERBOARD
+--------------------------------
+
+Create leaderboard screen:
+
+• top wins
+• top coins
+• weekly ranking
+
+Load data from Firebase.
+
+--------------------------------
+14. STORE SYSTEM
+--------------------------------
+
+Add in-game store:
+
+Items:
+
+• avatars
+• dice skins
+• board themes
+
+Purchases saved to Firebase profile.
+
+--------------------------------
+15. REWARD SYSTEM
+--------------------------------
+
+Add engagement features:
+
+• daily reward
+• spin wheel
+• match win reward
+
+--------------------------------
+16. ADMOB MONETIZATION
+--------------------------------
+
+Integrate AdMob ads:
+
+• banner ads on menu
+• interstitial ads after matches
+• rewarded ads for extra coins
+
+Use test ad IDs for now.
+
+--------------------------------
+17. PERFORMANCE
+--------------------------------
+
+Optimize performance:
+
+• smooth animations
+• stable 60 FPS
+• reduce unnecessary renders
+
+--------------------------------
+18. ANDROID BUILD
+--------------------------------
+
+Prepare Android build configuration.
+
+Generate:
+
+• APK for testing
+• AAB for Play Store
+
+Add:
+
+• app icon
+• splash screen
+• privacy policy placeholder
+• terms of service placeholder
+
+--------------------------------
+FINAL RESULT
+--------------------------------
+
+The final result must be a polished Ludo mobile game with:
+
+• premium board
+• colorful UI
+• glossy tokens
+• animated dice
+• smooth gameplay
+• working multiplayer
+• AI bot fallback
+• Firebase backend
+• AdMob monetization
+• Android build ready for Play Store.

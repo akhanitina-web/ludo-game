@@ -1,0 +1,259 @@
+SYSTEM INSTRUCTION
+
+Treat this prompt as a strict specification.
+Do not partially modify code.
+Refactor the relevant UI and logic so the requirements are followed exactly.
+
+Do not ignore any requirement.
+
+If any existing code conflicts with the requirements, rewrite that part.
+
+---
+
+APP TYPE
+
+Mobile Ludo game.
+
+UI must behave like a professional mobile game.
+
+---
+
+SAFE AREA (CRITICAL)
+
+Ensure the UI works on phones with notches and status bars.
+
+Wrap all screens in SafeAreaView.
+
+Add safe area padding for:
+
+Top (status bar / notch)
+
+Bottom (gesture bar area)
+
+Ensure no UI element is cut.
+
+---
+
+HOME SCREEN FIX
+
+Current issues:
+The crown logo and title can be cut by the phone notch.
+The bottom stats row can be cut by the phone edge.
+
+Fix:
+
+Top section:
+Crown logo
+Title "Ludo Nova"
+
+Ensure these elements are fully visible below the safe area.
+
+Home screen layout:
+
+Top safe area
+
+Logo
+Title
+Player badge
+
+Menu buttons
+
+Bottom area:
+
+Daily Reward
+Spin Wheel
+
+Stats row
+
+Bottom elements must never be cut.
+
+If needed enable scrolling instead of clipping UI.
+
+---
+
+GAME SCREEN LAYOUT
+
+Rebuild the game screen layout.
+
+Layout proportions:
+
+Top area 10%
+
+Header text:
+"Roll the dice!"
+
+Middle area 70%
+
+Ludo board
+
+Bottom area 20%
+
+Player panels
+Dice
+
+Ensure bottom UI is fully visible.
+
+Add safe area padding.
+
+---
+
+BOARD
+
+Use the uploaded board image only.
+
+Never generate a board with code.
+
+Never draw a board with canvas.
+
+Board rules:
+
+Board width = 90–92% of screen width.
+
+Maintain square ratio.
+
+Board must be centered on screen.
+
+Remove any black container or background box behind the board.
+
+The board must appear large and dominant similar to professional Ludo games.
+
+---
+
+TOKENS
+
+Replace current tokens.
+
+Tokens must be glossy circular pieces.
+
+Colors:
+
+Red
+Blue
+Green
+Yellow
+
+Token size must fit correctly inside the home circles.
+
+Token diameter ≈ 55–60% of the home circle.
+
+Tokens must not appear oversized.
+
+Add animations:
+
+Smooth movement
+Bounce landing
+Capture return animation
+
+Highlight playable tokens with glow.
+
+---
+
+DICE
+
+Create animated dice.
+
+Dice location:
+
+Bottom-right corner inside safe area.
+
+Dice animation:
+
+Shake
+Rotate roll
+Bounce landing
+
+Dice should look like a polished white cube.
+
+Display correct face value.
+
+---
+
+PLAYER PANELS
+
+Player panels must appear above the bottom safe area.
+
+Show:
+
+Player name
+Token progress
+Color indicator
+
+Panels must remain visible and aligned.
+
+---
+
+COIN SYSTEM
+
+Add persistent coins.
+
+Coins earned by:
+
+Winning matches
+Daily reward
+Spin wheel
+
+Store coins in persistent storage.
+
+---
+
+ADMOB
+
+Integrate AdMob.
+
+Ad types:
+
+Rewarded ads → bonus coins
+Interstitial ads → after match
+
+Use test IDs.
+
+---
+
+MULTIPLAYER
+
+Implement multiplayer.
+
+Use WebSocket or Photon.
+
+Matchmaking modes:
+
+Quick match
+Private room code
+
+If no player joins within 10 seconds:
+
+Spawn AI opponent.
+
+---
+
+ANTI CHEAT
+
+Prevent cheating.
+
+Dice rolls generated server-side.
+
+Validate token movement.
+
+Protect coin balance from manipulation.
+
+---
+
+FINAL VALIDATION
+
+Before finishing verify:
+
+Home screen crown visible
+Home screen bottom stats visible
+Top safe area respected
+Bottom safe area respected
+Board large and centered
+Board image used correctly
+Black container behind board removed
+Tokens aligned correctly
+Tokens not oversized
+Dice bottom-right
+Player panels visible
+Animations smooth
+Coins saved correctly
+Ads integrated
+Multiplayer working

@@ -1,0 +1,204 @@
+The current result is still incorrect.
+
+The board image is not being used and the UI does not match the reference design.
+
+Fix everything now.
+
+---
+
+IMPORTANT RULE
+
+Stop using the old board grid layout.
+
+Delete the existing board rendering logic completely.
+
+Use the uploaded assets.
+
+---
+
+BOARD IMAGE
+
+Use this board image as the game board:
+
+attached_assets/Board2_1774415402279.jpeg
+
+Steps:
+
+1. Find the board component.
+2. Remove any grid or canvas drawing logic.
+3. Render the board using an Image component.
+4. Center the board.
+
+Board size must be:
+
+85% of screen width.
+
+Maintain square ratio.
+
+Add a gold border frame around the board.
+
+---
+
+TOKENS
+
+Use these token images:
+
+attached_assets/Blue_Token_1774415402278.jpeg
+attached_assets/Red_Token_1774415402280.jpeg
+attached_assets/Green_Token_1774415402280.jpeg
+attached_assets/Yellow_Token_1774415402281.jpeg
+
+Tokens must:
+
+• spawn inside home circles
+• move on board positions
+• animate smoothly
+
+---
+
+DICE
+
+Replace the dice with this image:
+
+attached_assets/Dice_1774415402279.jpeg
+
+Place dice in bottom right corner.
+
+Add roll animation.
+
+---
+
+GAME SCREEN
+
+Background must match the home screen style.
+
+Use deep blue gradient:
+
+#041a3d → #0b3d91
+
+Add subtle glowing particle effects.
+
+---
+
+HOME SCREEN UI
+
+Match the Royal Ludo style reference.
+
+Top section:
+
+gold crown icon
+
+title:
+
+Ludo Nova
+
+subtitle:
+
+ONLINE
+
+Use gold gradient text with glow.
+
+---
+
+PLAYER CARD
+
+Show:
+
+avatar image
+player name
+star rating
+coin balance
+
+If avatar is missing show default avatar.
+
+Coins must show gold coin icon.
+
+---
+
+MENU BUTTONS
+
+Create glowing cards:
+
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+
+Each card must include:
+
+icon
+title
+subtitle
+
+Cards must have:
+
+rounded corners
+glass effect
+soft glow border
+shadow
+
+---
+
+BOTTOM FEATURES
+
+Add two cards:
+
+Daily Reward (gold card)
+
+Spin Wheel (blue glowing card)
+
+---
+
+BOTTOM NAVIGATION
+
+Add icons:
+
+Leaderboard
+Store
+Profile
+Settings
+
+---
+
+MULTIPLAYER
+
+Keep the existing WebSocket multiplayer.
+
+Flow:
+
+Play Online → search players
+
+If no players after 10 seconds → add AI bots.
+
+---
+
+COIN SYSTEM
+
+Coins must increase when player wins.
+
+Daily reward gives coins.
+
+Spin wheel gives coins.
+
+---
+
+ADS
+
+Keep AdMob placeholders:
+
+Rewarded ads
+Interstitial ads
+
+---
+
+FINAL RESULT
+
+The board must now display using the uploaded board image.
+
+Tokens must use the uploaded token images.
+
+Dice must use the uploaded dice image.
+
+UI must match the Royal Ludo style reference.
+
+The game should visually look like a commercial mobile Ludo game.

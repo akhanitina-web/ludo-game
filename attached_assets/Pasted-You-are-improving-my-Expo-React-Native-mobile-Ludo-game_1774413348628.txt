@@ -1,0 +1,254 @@
+You are improving my Expo / React Native mobile Ludo game project.
+
+Before making changes, scan the entire codebase and understand how the game works.
+
+Then perform a full redesign and bug fix so the game becomes a professional Play Store quality Ludo game.
+
+IMPORTANT
+Use the uploaded images as the exact visual reference for the board, tokens, dice, and UI style.
+
+The generated assets must look the same style as the uploaded images.
+
+---
+
+GAME NAME CHANGE
+
+Rename the game everywhere from
+
+Ludo Master Pro
+Royal Ludo
+
+to the new official name:
+
+Ludo Empire
+
+Update this name in:
+
+• splash screen
+• main menu title
+• game header
+• metadata
+• app title
+• package display name
+
+---
+
+UI DESIGN (MATCH IMAGE STYLE)
+
+The UI must match the premium mobile game style shown in the uploaded images.
+
+Use:
+
+Background
+
+• deep dark blue gradient
+• subtle glow effects
+• soft lighting
+
+Buttons
+
+• rounded corners
+• glossy gradients
+• glowing borders
+• colorful icons
+
+Panels
+
+• smooth shadows
+• glass style cards
+
+The UI must look modern, colorful, and attractive.
+
+Remove the plain black ugly UI.
+
+---
+
+MAIN MENU DESIGN
+
+Create a polished main menu similar to premium Ludo games.
+
+Top section
+
+• Ludo Empire logo
+• crown icon above title
+• player avatar
+• coin balance
+
+Main buttons
+
+• Play Online
+• VS AI
+• Local Multiplayer
+• Private Room
+
+Bottom cards
+
+• Daily Reward
+• Spin Wheel
+
+Bottom navigation bar
+
+• Leaderboard
+• Store
+• Profile
+• Settings
+
+---
+
+BOARD DESIGN
+
+Use the uploaded board image as the exact style reference.
+
+Create a board that looks the same style as the uploaded board:
+
+• glossy colorful tiles
+• bright red blue green yellow zones
+• gold outer border
+• smooth rounded squares
+• safe spot stars
+• arrow path indicators
+• glowing center
+
+Board resolution minimum:
+
+2048 x 2048
+
+---
+
+BOARD LAYOUT FIX
+
+The current board is small and looks bad.
+
+Fix layout so:
+
+• board occupies 75–80% of the screen
+• board centered perfectly
+• minimal empty space
+
+---
+
+TOKENS
+
+Use the uploaded pawn/token images.
+
+Create tokens exactly matching that style.
+
+Tokens:
+
+• red pawn
+• blue pawn
+• green pawn
+• yellow pawn
+
+Token style
+
+• glossy 3D appearance
+• reflection highlight
+• soft shadow
+
+Animations
+
+• sliding movement between tiles
+• bounce when landing
+• glow when token can move
+• capture animation
+
+---
+
+DICE DESIGN
+
+Create a dice matching the style of the reference.
+
+Dice style
+
+• glossy white cube
+• black dots
+• rounded edges
+• soft shadow
+
+Add animations
+
+• dice roll animation
+• bounce after roll
+
+Dice should appear bottom-right of board.
+
+---
+
+GAMEPLAY LAYOUT
+
+Top bar
+
+• turn indicator
+• pause button
+• settings icon
+
+Center
+
+• large board
+
+Bottom
+
+• player panels
+• dice button
+
+---
+
+MULTIPLAYER SERVER FIX
+
+Currently the game shows:
+
+"Could not connect to server"
+
+Fix the multiplayer backend.
+
+Ensure:
+
+• WebSocket server starts correctly
+• correct socket connection
+• matchmaking works
+• private rooms work
+• create room works
+• join room works
+
+If no real players join within 12 seconds:
+
+Automatically add AI bots.
+
+---
+
+ERROR FIX
+
+Fix the error:
+
+6000ms timeout exceeded
+
+Ensure the game loads smoothly with no crashes.
+
+---
+
+ANIMATIONS
+
+Add smooth animations:
+
+• token movement
+• dice rolling
+• capture animation
+• button press animation
+• victory celebration
+
+---
+
+FINAL RESULT
+
+The finished game must look like a polished Play Store Ludo game with:
+
+• premium glossy board
+• modern colorful UI
+• smooth animations
+• working multiplayer
+• clean layout
+• no crashes
+• no black ugly interface
+
+Use the uploaded images as the exact visual reference for the board, tokens, dice and style.

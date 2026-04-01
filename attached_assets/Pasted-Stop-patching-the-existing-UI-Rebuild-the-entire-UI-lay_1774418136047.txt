@@ -1,0 +1,253 @@
+Stop patching the existing UI.
+
+Rebuild the entire UI layout for both the HOME SCREEN and GAME SCREEN so it matches the Royal Ludo reference style and works correctly on all screen sizes.
+
+---
+
+SAFE AREA AND SCREEN STRUCTURE
+
+The current UI is getting cut from the bottom.
+
+Wrap the entire app inside SafeAreaView.
+
+Use this structure:
+
+SafeAreaView
+ScrollView
+Main container
+
+This ensures the UI does not get cut on smaller screens.
+
+Add bottom padding:
+
+40px
+
+---
+
+HOME SCREEN DESIGN
+
+Background must be a premium deep blue gradient:
+
+#041a3d → #0b3d91
+
+Add subtle glowing particle effects.
+
+---
+
+HEADER
+
+Top center must contain:
+
+Gold crown icon
+
+Title:
+
+Ludo Nova
+
+Subtitle:
+
+ONLINE
+
+Text must use gold gradient with glow effect.
+
+---
+
+PLAYER PROFILE CARD
+
+Create a rounded glass card.
+
+Inside the card show:
+
+Avatar circle (left)
+
+Player name
+
+Star rating row
+
+Coin badge on the right
+
+Coins must have gold coin icon.
+
+---
+
+GAME MODE CARDS
+
+Create large glowing cards stacked vertically.
+
+Cards:
+
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+
+Each card must include:
+
+Large icon
+Title
+Subtitle
+
+Card design:
+
+Rounded corners
+Glass morphism style
+Soft glow border
+Drop shadow
+
+Spacing between cards:
+
+14px
+
+---
+
+BOTTOM MENU ICONS
+
+Create glowing icons:
+
+Leaderboard
+Store
+Profile
+Settings
+
+Icons must have soft glow.
+
+---
+
+REWARD CARDS
+
+Create two large cards:
+
+Daily Reward (gold card)
+
+Spin Wheel (blue glowing card)
+
+Cards must have rounded corners and glow.
+
+Add margin bottom:
+
+30px
+
+---
+
+STATS ROW
+
+At the bottom show:
+
+Wins
+Matches
+Win rate
+
+This row must not be cut by the screen.
+
+---
+
+GAME SCREEN DESIGN
+
+Game screen must follow this layout:
+
+Top:
+
+Pause button (left)
+
+Menu button (right)
+
+Center text:
+
+Roll the dice!
+
+---
+
+BOARD
+
+The board is currently too small.
+
+Fix the board layout.
+
+Board must use:
+
+90% of screen width.
+
+Maintain square ratio.
+
+Center the board.
+
+Remove any extra white container around the board.
+
+Use this board image only:
+
+attached_assets/Board2_1774415402279.jpeg
+
+Do not generate a board or draw grid lines.
+
+---
+
+TOKENS
+
+Stop using the uploaded JPEG tokens.
+
+Create programmatic circular pawns.
+
+Each pawn must have:
+
+3D glossy effect
+Inner highlight
+Soft shadow
+
+Colors:
+
+Red
+Green
+Blue
+Yellow
+
+Token size:
+
+42px
+
+Tokens must appear centered inside the board home circles.
+
+Remove any debug coordinate markers.
+
+---
+
+TOKEN MOVEMENT
+
+Add smooth movement animation.
+
+Step duration:
+
+120ms
+
+Add bounce when landing.
+
+---
+
+DICE
+
+Place dice in the bottom-right corner.
+
+Add roll animation.
+
+Dice must rotate and bounce when rolled.
+
+---
+
+GAME BACKGROUND
+
+Use the same deep blue gradient as the home screen.
+
+---
+
+FINAL RESULT
+
+The UI must not be cut at the bottom.
+
+The home screen must scroll if the screen height is small.
+
+The UI must visually match a premium Royal Ludo style.
+
+The board must be large and centered.
+
+Tokens must be glossy circular pawns.
+
+The game should look like a professional mobile Ludo game similar to Ludo King.

@@ -1,0 +1,125 @@
+Fix and upgrade my Ludo mobile game UI, navigation, and gameplay logic completely.
+
+STRICT RULES:
+- Do NOT create a new project
+- Do NOT break existing structure
+- Modify existing components only
+- Keep game performant and mobile-friendly
+- Improve UI to look like a premium mobile game
+
+================================
+1. FIX BUTTONS (CRITICAL)
+================================
+
+PROBLEM:
+- 2 Players and 3 Players buttons not working
+
+FIX:
+- Ensure ALL buttons work:
+  - 2 Players → start game with 2 players
+  - 3 Players → start game with 3 players
+  - 4 Players → start game with 4 players
+
+- Pass player count correctly to game screen
+- Initialize correct number of players in game state
+- Ensure navigation always moves to game screen
+
+================================
+2. FIX GAME INITIALIZATION
+================================
+
+- When game starts:
+  - Players load correctly based on selection
+  - Tokens are created for each player (4 each)
+  - Turn system starts properly
+  - No blank or broken state
+
+================================
+3. FIX UI (MAKE IT PREMIUM)
+================================
+
+PROBLEM:
+UI looks basic and misaligned
+
+IMPROVE:
+- Add proper spacing and padding
+- Center board perfectly
+- Improve player panels (top & bottom)
+- Add shadows, rounded corners, glow effects
+- Use balanced layout (no compression)
+
+BOARD:
+- Should be centered
+- Size ~85–90% of screen width
+- No stretching or distortion
+
+================================
+4. FIX TOKENS (VERY IMPORTANT)
+================================
+
+PROBLEM:
+Tokens not aligned correctly
+
+FIX:
+- Tokens must:
+  - Sit exactly inside grid cells
+  - Stay inside home base initially
+  - Not overlap incorrectly
+  - Move tile-by-tile properly
+
+- Use proper grid coordinate mapping
+- Use absolute positioning correctly
+
+================================
+5. FIX DICE (CRITICAL)
+================================
+
+PROBLEM:
+Dice not visible
+
+FIX:
+- Dice must be clearly visible on screen
+- Place dice near active player OR bottom center
+- Size: 50–60px
+- Ensure not hidden behind board (fix zIndex)
+
+LOGIC:
+- Only active player can roll
+- Dice click triggers roll animation/value
+
+================================
+6. FIX PLAYER UI
+================================
+
+- Show all active players properly:
+  - Top: Player 1 & 2
+  - Bottom: Player 3 & 4 (if exists)
+
+- Highlight active player
+- Show player color clearly
+
+================================
+7. FIX LAYOUT ISSUES
+================================
+
+- No overlapping elements
+- No compressed UI
+- Proper flex layout
+- Responsive on mobile screen
+
+================================
+EXPECTED RESULT
+================================
+
+- All buttons working (2/3/4 players)
+- Game starts correctly every time
+- Board centered and clean
+- Tokens perfectly aligned
+- Dice visible and usable
+- UI looks like a polished mobile game
+
+================================
+
+After fixing, explain:
+- What was wrong
+- What was fixed (buttons, UI, tokens, dice)

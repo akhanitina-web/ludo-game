@@ -1,0 +1,104 @@
+You are a senior mobile game UI/UX designer and React developer.
+Redesign and polish the main lobby screen UI of my mobile game “Ludo Nova Online” using the attached reference image as the visual target.
+The final UI must look almost identical in layout hierarchy, spacing, and quality to the reference image while keeping my existing features.
+Do NOT remove functionality.
+IMPORTANT FIXES (MANDATORY)
+Fix the following problems from the current UI:
+The player stats section (Wins / Matches / Win Rate) is currently cut off at the bottom.
+Ensure the full stats section is visible with proper bottom padding.
+The board illustration currently looks small and low quality.
+Replace it with a large premium 3D-style Ludo board illustration similar to the reference image.
+The tokens on the board look ugly and unrealistic.
+Replace them with glossy, premium 3D tokens with proper highlights and shadows.
+The spacing between UI sections is uneven.
+Fix vertical spacing so the layout feels balanced.
+The main buttons are too close together.
+Add consistent spacing between buttons.
+The overall layout must match the reference image hierarchy.
+LAYOUT STRUCTURE (STRICT ORDER)
+The screen must follow this exact order from top to bottom:
+HEADER
+Player avatar | player name | coin balance | settings icon
+TITLE AREA
+Crown icon
+LUDO NOVA
+ONLINE
+HERO VISUAL SECTION
+Large premium Ludo board illustration
+Tokens + dice placed on the board
+Soft glow behind the board
+MAIN GAME BUTTONS
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+SECONDARY NAVIGATION
+Leaderboard | Store | Profile
+REWARD SECTION
+Daily Reward card
+Spin Wheel card
+PLAYER STATS SECTION
+Wins | Matches | Win Rate
+HERO BOARD DESIGN
+The board illustration must be:
+Large
+Centered
+Premium 3D style
+Glossy tokens
+Realistic dice
+Soft glow around the board
+The board should feel like a centerpiece hero graphic.
+It must match the visual style of the reference image.
+BUTTON DESIGN
+Buttons must be:
+Large rounded rectangles
+Glass gradient style
+Soft glow edges
+Strong shadows
+Each button contains:
+Icon
+Title text
+Subtitle text
+Buttons should slightly scale when tapped.
+SPACING RULES
+Maintain consistent spacing:
+Header → Title = 24px
+Title → Board = 20px
+Board → Buttons = 28px
+Between buttons = 16px
+Buttons → Navigation row = 24px
+Navigation → Rewards = 20px
+Rewards → Stats = 24px
+Bottom padding = 32px
+Ensure nothing is cut off at the bottom.
+BACKGROUND DESIGN
+Use a deep navy gradient background.
+Add subtle low-opacity shapes:
+Dice
+Tokens
+Board tiles
+Add a soft radial glow behind the board illustration.
+COLOR STYLE
+Background gradient
+#0a1f44 → #081633
+Gold accents
+#ffd700
+Glow highlight
+#00d2ff
+Use smooth gradients and glow effects.
+ANIMATIONS
+Add subtle micro animations:
+Buttons scale on press
+Coin sparkle when updated
+Crown shimmer animation
+Spin wheel rotates slowly
+Board glow pulse
+Animations must remain lightweight.
+FINAL GOAL
+The final UI should look like a high-end Play Store mobile game lobby.
+It must feel:
+Premium
+Balanced
+Clean
+Visually engaging
+The result should closely match the layout and visual hierarchy of the reference image.

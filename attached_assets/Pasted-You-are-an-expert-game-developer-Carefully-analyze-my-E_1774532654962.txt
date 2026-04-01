@@ -1,0 +1,206 @@
+You are an expert game developer. Carefully analyze my ENTIRE project before making changes.
+
+This is a React / TypeScript web-based Ludo game project. It was generated using AI prompts and currently has multiple gameplay bugs, UI problems, and incomplete multiplayer functionality.
+
+Your job is to FULLY FIX and REBUILD the broken systems so the game becomes stable, visually clean, and ready for mobile deployment.
+
+Do NOT make small patches. Instead review the full codebase and refactor the necessary systems properly.
+
+---
+
+PART 1 — FIX CORE LUDO GAME ENGINE
+
+The current token movement system is broken.
+
+Observed bugs:
+
+• Tokens move normally for a few rounds then suddenly jump to the winning panel
+• Tokens reach home after ~25 tiles instead of completing the full board
+• Capture sometimes fails
+• Dice sometimes stops responding
+• Turn switching occasionally breaks
+• Game can freeze after capture
+• AI players also experience the same movement bugs
+
+The root cause is likely incorrect board position logic instead of step-based tracking.
+
+Rebuild the movement system using a proper step-based model.
+
+Game rules reference:
+
+A token must complete a full lap around the board before entering the home column.
+
+Implement correct logic:
+
+Board path length = 52
+Home path length = 5
+Total steps to finish = 57
+
+Each token must track:
+
+token.totalSteps
+
+Movement rules:
+
+if totalSteps < 52 → move along board path
+if 52 ≤ totalSteps ≤ 57 → move in home column
+if totalSteps > 57 → movement invalid
+
+Also correctly implement:
+
+• capture opponent token → send to base
+• safe tiles where capture is not allowed
+• extra turn when rolling 6
+• prevent infinite 6 rolls (3 six rule optional)
+• correct turn rotation between players
+• victory detection only when ALL tokens finish
+
+Fix these files if necessary:
+
+ludoLogic.ts
+gameLogic.ts
+GameContext.tsx
+LudoBoard.tsx
+
+---
+
+PART 2 — REBUILD GAME BOARD UI
+
+The current board looks messy and poorly aligned.
+
+Problems observed:
+
+• board is too small
+• token alignment incorrect
+• tile spacing inconsistent
+• bottom player panel looks ugly
+• dice placement awkward
+• overall layout not mobile friendly
+
+Completely rebuild the board UI.
+
+Requirements:
+
+• Use a proper 15×15 Ludo grid structure
+• Board should occupy ~85% of screen width
+• Tokens centered inside tiles
+• Token size ≈ 65% of tile size
+• Smooth movement animation between tiles
+• Dice should appear as a floating button near board edge
+• Remove current bottom player bar and redesign player indicators
+
+Player indicators should appear around the board edges showing:
+
+• player color
+• player name / bot label
+• tokens remaining
+• turn indicator
+
+---
+
+PART 3 — IMPROVE GAME SCREEN LAYOUT
+
+Redesign the gameplay screen to feel like a modern mobile casual game.
+
+Layout structure should be:
+
+Top HUD:
+• pause button
+• settings
+• coins display
+
+Center:
+• large Ludo board
+
+Around board:
+• player indicators
+
+Floating element:
+• dice button
+
+Ensure responsive layout for mobile screens.
+
+---
+
+PART 4 — FIX ADS BUTTON
+
+Currently the "Watch Ad for Coins" button does not work.
+
+Fix the rewarded ad logic.
+
+Requirements:
+
+• button must trigger rewarded ad event
+• after ad completes → coins added to player balance
+• handle ad failure gracefully
+
+---
+
+PART 5 — FIX PHOTON MULTIPLAYER CONNECTION
+
+The private room screen currently shows:
+
+"Could not connect to server. Playing with AI instead."
+
+The game already has a Photon App ID and multiplayer UI.
+
+Implement working multiplayer using Photon Realtime.
+
+Requirements:
+
+• connect to Photon using existing App ID
+• connect to region "asia"
+• auto connect when multiplayer selected
+• join lobby
+• create room
+• join room using code
+• sync player turns
+• sync dice rolls
+• sync token movement
+
+If server connection fails show retry option instead of forcing AI.
+
+---
+
+PART 6 — FIX REPLIT SIMULATION ISSUES
+
+The project is being tested inside Replit.
+
+Ensure:
+
+• game runs properly in web preview
+• websocket connections handled correctly
+• multiplayer fallback works only if connection truly fails
+
+---
+
+PART 7 — CLEAN PROJECT STRUCTURE
+
+Refactor project structure into:
+
+/components
+/game
+/network
+/ui
+/utils
+
+Remove unused code and duplicate logic.
+
+Ensure the project compiles cleanly.
+
+---
+
+FINAL RESULT
+
+After completing all tasks the game should have:
+
+• stable token movement
+• correct Ludo rules implementation
+• polished board UI
+• improved game layout
+• working Photon multiplayer
+• functioning rewarded ads
+• clean code architecture
+• smooth gameplay without freezes
+
+Review all files before implementing fixes and ensure the final build runs without errors.

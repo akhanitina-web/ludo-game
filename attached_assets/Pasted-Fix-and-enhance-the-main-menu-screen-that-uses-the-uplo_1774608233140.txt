@@ -1,0 +1,162 @@
+Fix and enhance the main menu screen that uses the uploaded reference image as the background.
+
+IMPORTANT GLOBAL RULES
+
+• Keep the reference image exactly as it is.
+• Do NOT redesign the UI.
+• Do NOT generate new graphics.
+• Do NOT move the buttons from their positions in the image.
+• Only fix alignment, button functionality, safe area spacing, and add animations.
+• The screen must fit inside one mobile screen without scrolling.
+
+REFERENCE IMAGE
+
+• Crop the image to remove the outer phone frame.
+• Use only the inner UI area as the full-screen background.
+• Scale the background to fit portrait mobile screens.
+
+SAFE AREA SUPPORT (VERY IMPORTANT)
+
+Ensure the layout works correctly on all devices.
+
+• Use SafeAreaView for the entire screen.
+• Prevent UI from overlapping device notch, dynamic island, or bottom navigation bars.
+• Add proper top and bottom padding automatically based on device safe areas.
+
+TOP BAR FIX
+
+Correct the alignment of the top bar elements.
+
+Left side:
+• Player avatar
+• Player name
+
+Right side:
+• Coin counter
+• Settings icon
+
+Rules:
+• Keep them inside the safe area.
+• Do not let them overlap the notch or dynamic island.
+• Align them horizontally on the same row.
+
+INTERACTIVE BUTTONS
+
+Create invisible clickable overlay areas exactly on top of the buttons in the reference image.
+
+These buttons must work correctly:
+
+Play Online
+→ open online matchmaking screen
+
+VS AI
+→ start AI match
+
+Local Multiplayer
+→ open local multiplayer mode
+
+Private Room
+→ open private room code screen
+
+IMPORTANT BUG FIX
+
+Currently the following buttons are not working:
+
+VS AI
+Local Multiplayer
+
+Fix their onPress / click handlers so they properly navigate to their screens.
+
+BOTTOM NAVIGATION
+
+Create clickable areas for the following icons:
+
+Leaderboard
+→ open leaderboard screen
+
+Store
+→ open store screen
+
+Profile
+→ open player profile screen
+
+REWARD SECTION
+
+Make the following sections interactive:
+
+Daily Reward
+→ open daily reward popup
+
+Spin Wheel
+→ open spin wheel reward screen
+
+BOTTOM STATS PANEL
+
+Ensure the bottom stats panel is fully visible.
+
+It must display:
+
+Wins
+Matches
+Win Rate
+
+Add bottom safe area padding so it is never cut off.
+
+BUTTON ANIMATION (BOUNCE EFFECT)
+
+All main buttons should have a bounce press animation.
+
+When pressed:
+
+• scale button to 0.92
+• bounce to 1.05
+• return smoothly to 1.0
+
+Duration: 150–200ms.
+
+DAILY REWARD & SPIN WHEEL ANIMATION
+
+These panels should attract attention with a soft idle animation.
+
+Animation style:
+
+• gentle vertical floating motion
+• move up and down about 6–8px
+• smooth looping every 2 seconds
+
+BOARD AREA ANIMATION
+
+Add subtle premium effects around the Ludo board:
+
+• soft glow pulse around the board
+• sparkle particles around board corners
+• rotating light ring under the board
+
+TITLE ANIMATION
+
+Add a golden shine sweep animation across the "LUDO NOVA" title.
+
+BACKGROUND EFFECTS
+
+Add very subtle floating dice particles in the background.
+
+Particles should:
+
+• move slowly
+• fade in and out
+• not distract from the UI
+
+SOUND EFFECTS
+
+Add menu sound effects:
+
+• looping background menu music
+• button click sound
+• reward collection sound
+
+PERFORMANCE RULES
+
+• keep animations lightweight
+• maintain smooth 60fps performance
+• do not regenerate the UI
+• only enhance interaction and animations on top of the reference image

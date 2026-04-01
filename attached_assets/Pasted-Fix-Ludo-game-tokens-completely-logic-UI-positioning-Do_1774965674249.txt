@@ -1,0 +1,163 @@
+Fix Ludo game tokens completely (logic + UI + positioning). Do NOT modify board design or navigation. Only fix token system.
+
+================================
+
+1. ALWAYS RENDER TOKENS (CRITICAL)
+   ================================
+
+PROBLEM:
+Tokens appear only after dice click.
+
+FIX:
+
+- Tokens must render immediately on game load
+- Do NOT depend on dice state
+
+Ensure token state is initialized on game start:
+
+Each player must have:
+{
+id,
+color,
+position: "home",
+pathIndex: -1
+}
+
+Render tokens even when position = "home"
+
+================================
+2. TOKEN DESIGN (PREMIUM LOOK)
+
+PROBLEM:
+Tokens look like flat dots.
+
+REPLACE with this EXACT style:
+
+<View style={{
+width: 20,
+height: 20,
+borderRadius: 10,
+backgroundColor: playerColor,
+borderWidth: 2,
+borderColor: "#ffffff",
+shadowColor: "#000",
+shadowOpacity: 0.4,
+shadowRadius: 4,
+shadowOffset: { width: 0, height: 2 },
+elevation: 5,
+justifyContent: "center",
+alignItems: "center"
+}}>
+<View style={{
+width: 6,
+height: 6,
+borderRadius: 3,
+backgroundColor: "rgba(255,255,255,0.6)"
+}} />
+</View>
+
+This gives:
+
+- depth
+- highlight
+- premium feel
+
+================================
+3. FIX BASE (HOME) POSITIONING
+
+PROBLEM:
+Tokens are misaligned inside base.
+
+FIX:
+
+Each base has 4 fixed positions (2x2 layout)
+
+Example positions (relative):
+
+[
+{ x: 25%, y: 25% },
+{ x: 75%, y: 25% },
+{ x: 25%, y: 75% },
+{ x: 75%, y: 75% }
+]
+
+- Place tokens using absolute positioning inside base container
+- Use transform: translate(-50%, -50%) to center perfectly
+
+================================
+4. FIX TILE CENTER ALIGNMENT
+
+PROBLEM:
+Tokens are not centered on path tiles.
+
+FIX:
+
+- Every tile must have a defined center position
+- Token position must be placed at EXACT tile center
+
+Example:
+
+position: "absolute",
+left: tileX,
+top: tileY,
+transform: [{ translateX: -10 }, { translateY: -10 }]
+
+(10 = half of token size)
+
+================================
+5. MULTIPLE TOKENS ON SAME TILE
+
+PROBLEM:
+Tokens overlap badly.
+
+FIX:
+
+If multiple tokens on same tile:
+
+- Slight offset:
+
+[
+{ x: 0, y: 0 },
+{ x: 6, y: 0 },
+{ x: 0, y: 6 },
+{ x: 6, y: 6 }
+]
+
+Apply offset dynamically
+
+================================
+6. ENSURE VISIBILITY LAYER
+
+- Tokens must render ABOVE board
+
+Use:
+
+position: "absolute",
+zIndex: 10
+
+================================
+7. COLOR CORRECTNESS
+
+Ensure token colors match players:
+
+- Red
+- Green
+- Yellow
+- Blue
+
+================================
+
+EXPECTED RESULT:
+
+- Tokens visible immediately on load
+- Tokens look like real pieces (not dots)
+- Tokens properly placed in base (2x2 layout)
+- Tokens centered on tiles
+- No overlap issues
+- Premium visual feel
+
+Confirm after fix:
+
+- tokens visible before dice
+- tokens aligned properly
+- tokens styled with shadow

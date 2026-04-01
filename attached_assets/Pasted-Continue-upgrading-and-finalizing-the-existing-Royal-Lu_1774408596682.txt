@@ -1,0 +1,214 @@
+Continue upgrading and finalizing the existing Royal Ludo Online / Ludo Master Pro project from the latest checkpoint. Do NOT rebuild the project from scratch. Resume work from the current codebase and continue improving the existing gameplay, UI, and systems.
+
+Upgrade and finalize the Royal Ludo Online mobile game into a polished production-ready game with premium visuals, secure multiplayer, and monetization while keeping the current project structure and gameplay logic.
+
+VISUAL DESIGN OVERHAUL
+
+Redesign the UI to look modern, colorful, and attractive for Play Store users.
+
+Menu / UI style:
+• Use a bright gradient background (soft blue, cream, or light warm tones)
+• Use colorful rounded buttons with shadows and glow
+• Make icons glossy and modern
+• Panels should be clean, with soft shadows and rounded corners
+• Maintain a playful and friendly board-game style
+
+LUDO BOARD DESIGN
+
+Replace the current board with a high-resolution Ludo board image.
+
+Generate a premium board with:
+
+• bright red, blue, green, yellow home areas
+• white path tiles with clear borders
+• visible safe spots
+• arrows indicating movement
+• subtle shadows and lighting
+• resolution at least 2048×2048 for clarity
+
+Use the board image as the game background instead of drawing squares in code.
+
+TOKENS
+
+Create glossy 3D-style tokens for each color:
+
+• Red
+• Blue
+• Green
+• Yellow
+
+Tokens should have:
+
+• shiny plastic look
+• soft shadow under token
+• highlight reflections
+• smooth movement animations
+
+DICE DESIGN
+
+Create a premium animated dice:
+
+• white glossy 3D dice
+• black dots
+• smooth roll animation
+• rotation animation before landing
+• slight bounce when stopping
+
+GAME ANIMATIONS
+
+Implement smooth animations including:
+
+• dice rolling animation
+• token movement step-by-step
+• token bounce when landing
+• capture animation when opponent token is killed
+• fireworks and confetti animation when a player wins
+
+Add smooth easing animations to make gameplay feel lively.
+
+AUDIO SYSTEM
+
+Add sound effects and music:
+
+• dice roll sound
+• token move sound
+• capture sound
+• victory music
+• button click sounds
+• background music during gameplay
+
+Add settings toggles to enable/disable sound and music.
+
+MULTIPLAYER SYSTEM
+
+Continue implementing the real online multiplayer system using a Node.js WebSocket server.
+
+Features required:
+
+• quick matchmaking
+• create room
+• join room using room code
+• 2–4 players per match
+• real-time synchronization of turns
+• synchronized dice rolls
+• synchronized token movement
+• reconnect system if connection drops
+
+BOT FALLBACK
+
+If no real players are available in matchmaking:
+
+• automatically fill remaining slots with intelligent AI bots
+• bots should simulate real player behavior
+• bots should not be obviously predictable
+
+AI MODE
+
+Improve the AI opponent logic:
+
+• easy, medium, hard difficulty
+• strategic moves
+• avoid dangerous tiles
+• capture opponents when possible
+
+SECURITY AND ANTI-CHEAT
+
+Implement server-side validation to prevent cheating:
+
+• dice rolls generated only on server
+• token movement validated by server
+• match results verified server-side
+• prevent tampering with coins
+• protect APIs against fake requests
+• use secure communication between client and server
+
+COIN SYSTEM SECURITY
+
+Ensure the coin economy cannot be hacked:
+
+• coins stored in Firebase Firestore
+• server verifies coin updates
+• purchases validated
+• prevent client-side coin editing
+
+FIREBASE INTEGRATION
+
+Connect Firebase backend with:
+
+• Firebase Authentication (Google login + guest login)
+• Firestore database for player profiles
+• store coins
+• store owned avatars, dice skins, board themes
+• store match history
+• update leaderboard stats automatically
+
+LEADERBOARD
+
+Create a real leaderboard system:
+
+• top players by wins
+• top players by coins
+• weekly ranking
+
+Load leaderboard data from Firebase.
+
+STORE SYSTEM
+
+Ensure store purchases work correctly:
+
+• avatars
+• dice skins
+• board themes
+
+Purchased items must be stored in the player profile in Firebase.
+
+ADMONETIZATION
+
+Integrate Google AdMob ads:
+
+• banner ads on menu screens
+• interstitial ads after matches
+• rewarded ads for earning coins
+
+Use placeholder ad IDs for configuration.
+
+PERFORMANCE OPTIMIZATION
+
+Ensure the game runs smoothly on mobile:
+
+• optimize animations
+• reduce memory usage
+• maintain smooth gameplay at ~60 FPS
+
+ANDROID BUILD CONFIGURATION
+
+Prepare the project for Android release:
+
+• configure Android build settings
+• generate APK for testing
+• generate AAB file for Play Store upload
+• include required permissions
+• ensure compatibility with modern Android versions
+
+PLAY STORE READINESS
+
+Prepare the game for Play Store deployment:
+
+• app icon
+• splash screen
+• privacy policy link
+• terms of service placeholder
+
+FINAL RESULT
+
+The final game should be a fully playable Ludo mobile game with:
+
+• premium colorful board
+• shiny 3D tokens
+• animated dice
+• smooth gameplay animations
+• working multiplayer with bot fallback
+• secure coin system
+• Firebase backend
+• AdMob monetization
+• stable Android build ready for Play Store.

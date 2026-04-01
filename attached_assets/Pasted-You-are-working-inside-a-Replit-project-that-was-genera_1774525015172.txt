@@ -1,0 +1,73 @@
+You are working inside a Replit project that was generated through prompts and contains a React-based Ludo game with a multiplayer backend.
+
+Your task is to perform a FULL PROJECT AUDIT and FIX ALL ISSUES across the entire codebase.
+
+Context:
+This project was built using prompts and now contains multiple bugs and UI problems. The goal is to stabilize gameplay, improve visuals, and make the project ready for Android deployment for the Google Play Store.
+
+Project structure currently includes areas like:
+
+- artifacts/api-server (multiplayer game engine)
+- artifacts/mockup-sandbox (React UI)
+- scripts
+- assets and board graphics
+
+IMPORTANT:
+Do not only fix a single file. Scan and analyze the ENTIRE project and repair any logic, UI, or runtime issues you find.
+
+Gameplay bugs that must be fixed:
+
+1. Dice rolls but the player turn does not change.
+2. Dice sometimes stops responding after a roll.
+3. Tokens sometimes do not move after rolling the dice.
+4. When capturing an opponent token, the wrong token goes back to base.
+5. The game sometimes freezes after capturing a token.
+6. Token movement does not always update the UI.
+7. Game state sometimes becomes stuck and stops progressing.
+
+Multiplayer issues:
+8. Multiplayer connection sometimes fails with “6000ms timeout exceeded”.
+9. Ensure multiplayer logic properly synchronizes game state between players.
+10. Improve WebSocket error handling so the game never freezes.
+
+UI and design problems that must be improved:
+11. The current Ludo board design looks unattractive and low quality.
+12. Replace the board with a cleaner, higher-quality Ludo board layout.
+13. Ensure the board fills the screen correctly on mobile devices.
+14. Improve token appearance and make tokens easier to see.
+15. Improve the dice appearance and add smoother roll animations.
+16. Ensure all UI elements scale correctly on portrait mobile screens.
+17. Fix any layout issues where the board or UI does not fit properly.
+
+Mobile testing problems:
+18. The “Simulate on Android” preview currently does not work reliably.
+19. Adjust the project so it runs correctly in mobile environments.
+
+Architecture stabilization:
+20. Ensure the game engine logic correctly handles:
+
+- dice rolling
+- token movement
+- capture rules
+- turn switching
+- game completion conditions
+
+21. Ensure no gameplay actions can cause the game to freeze.
+22. Ensure the UI always reflects the correct game state.
+
+Android / Play Store preparation:
+23. This is currently a React web project.
+24. Prepare the project to be wrapped as an Android application.
+25. Configure the project so it can be packaged for Android using Capacitor.
+26. Ensure assets and UI work correctly on mobile screens.
+27. Provide clear commands to build an Android bundle for Google Play.
+
+Constraints:
+
+- Do not remove working features.
+- Maintain existing multiplayer architecture.
+- Only repair and improve the system.
+- Keep the code organized and readable.
+
+Final Goal:
+A fully playable Ludo game with stable gameplay logic, improved board design, responsive mobile UI, working multiplayer, and ready for Android Play Store deployment.

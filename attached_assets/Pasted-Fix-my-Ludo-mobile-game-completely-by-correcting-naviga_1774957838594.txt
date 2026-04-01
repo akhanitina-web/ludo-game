@@ -1,0 +1,160 @@
+Fix my Ludo mobile game completely by correcting navigation, layout, dice UI, and token rendering.
+
+STRICT RULES:
+- Modify ONLY existing files
+- Do NOT create unnecessary new files
+- Do NOT redesign UI (keep current look)
+- Focus on fixing logic, layout, and rendering only
+- Ensure everything works smoothly in Expo/React Native
+
+================================
+1. FIX APP START FLOW (CRITICAL)
+================================
+
+PROBLEM:
+App directly opens game screen.
+
+FIX:
+- Ensure initial route is "index"
+- Remove any automatic navigation to "game"
+- Check app/_layout.tsx → first screen must be index
+- Navigation should ONLY happen on button click
+
+FLOW:
+index → player-count → game
+
+================================
+2. PLAYER COUNT SCREEN (REQUIRED)
+================================
+
+Ensure player-count screen exists and works:
+
+UI:
+- 2 Players
+- 3 Players
+- 4 Players buttons
+
+LOGIC:
+- On click → save selected player count in global state/context
+- Then navigate to game screen
+
+================================
+3. FIX GAME SCREEN LAYOUT
+================================
+
+PROBLEM:
+Layout compressed / misaligned
+
+FIX STRUCTURE:
+
+<View style={{ flex: 1 }}>
+
+  {/* TOP PLAYERS */}
+  <View style={{ height: 100, flexDirection: 'row', justifyContent: 'space-between' }}>
+    {/* Player 1 & Player 2 */}
+  </View>
+
+  {/* BOARD */}
+  <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
+    {/* Ludo Board */}
+  </View>
+
+  {/* BOTTOM PLAYERS */}
+  <View style={{ height: 120, flexDirection: 'row', justifyContent: 'space-between' }}>
+    {/* Player 3 & Player 4 */}
+  </View>
+
+</View>
+
+- Board must be centered
+- Board size: ~90% width of screen
+- No overlapping UI
+
+================================
+4. FIX DICE UI (CRITICAL)
+================================
+
+PROBLEM:
+Dice missing / too small / misplaced
+
+FIX:
+- Each player panel must include a dice
+- Dice size: 50–60px
+- Clearly visible and centered in player panel
+
+LOGIC:
+- Only active player dice is clickable
+- Others are disabled
+
+Ensure dice is NOT hidden behind other elements (fix zIndex if needed)
+
+================================
+5. FIX TOKEN RENDERING (CRITICAL)
+================================
+
+PROBLEM:
+Tokens not visible or incorrectly placed
+
+FIX:
+
+- Tokens must render ABOVE board (use absolute positioning)
+- Each player has 4 tokens:
+
+{
+  id,
+  color,
+  position (home OR path index)
+}
+
+INITIAL STATE:
+- All tokens inside home/base area
+
+UI:
+- Tokens = colored circles (size 14–16px)
+- Correctly positioned inside base circles
+- Must not overlap incorrectly
+
+MOVEMENT:
+- Tokens move tile-to-tile (grid aligned)
+- No disappearing or jumping
+
+================================
+6. FIX TURN SYSTEM
+================================
+
+- Highlight active player visually
+- Only active player can roll dice
+- After dice roll → allow token movement
+- Ensure turn switches properly
+
+================================
+7. GENERAL FIXES
+================================
+
+- Fix any rendering bugs
+- Fix navigation errors
+- Fix layout overflow issues
+- Ensure no blank screens
+- Ensure all components load correctly
+
+================================
+EXPECTED RESULT
+================================
+
+- App starts on Home screen
+- Then Player Count screen
+- Then Game screen
+
+- Board centered and properly sized
+- Players visible (top & bottom)
+- Dice visible and working
+- Tokens visible inside home
+- Game playable without UI bugs
+
+================================
+
+After applying fixes, explain briefly:
+- Navigation fixes
+- Layout fixes
+- Dice fixes
+- Token fixes

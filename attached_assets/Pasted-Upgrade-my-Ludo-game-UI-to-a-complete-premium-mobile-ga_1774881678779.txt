@@ -1,0 +1,128 @@
+Upgrade my Ludo game UI to a complete premium mobile game home screen.
+
+IMPORTANT:
+
+- Do NOT remove existing features
+- Do NOT break navigation
+- Only enhance UI and ADD missing sections
+
+GOAL:
+Make it look like a real production-ready Ludo app (like Ludo King / Zupee)
+
+---
+
+1. KEEP EXISTING:
+
+- Title (LUDO NOVA)
+- Board preview
+- Buttons (Play Online, VS AI, Local Multiplayer, Private Room)
+
+---
+
+2. ADD BOTTOM SECTION (VERY IMPORTANT)
+
+Create a new section below buttons with:
+
+A) FEATURE CARDS:
+
+- Daily Reward (gold theme, gift icon)
+- Spin Wheel (colorful wheel icon, % progress)
+- Missions / Tasks (optional)
+
+Style:
+
+- Rounded cards
+- Gradient backgrounds
+- Glow + shadow
+- Slight animation (hover / pulse)
+
+---
+
+3. ADD BOTTOM NAVIGATION BAR
+
+Include 3–4 tabs:
+
+- 🏆 Leaderboard
+- 🛒 Store
+- 👤 Profile
+- ⚙️ Settings (optional)
+
+Style:
+
+- Floating bar
+- Glass effect (blur background)
+- Active tab highlight glow
+- Icons + labels
+
+---
+
+4. HEADER IMPROVEMENT
+
+Top section:
+
+- Player avatar (circular with glow border)
+- Username
+- Coins display (gold pill with shine)
+- Settings icon (top right)
+
+---
+
+5. VISUAL UPGRADE (IMPORTANT)
+
+- Dark blue gradient background
+- Add subtle particles / light effects
+- Premium glow everywhere (buttons, cards)
+- Soft shadows for depth
+
+---
+
+6. BUTTON REDESIGN
+
+Make buttons look like real game buttons:
+
+- Strong gradients
+- Glossy shine
+- Big rounded corners
+- Press animation
+- Add icons:
+  🌍 Play Online
+  🤖 VS AI
+  🎮 Local Multiplayer
+  🔒 Private Room
+
+---
+
+7. BOARD PREVIEW IMPROVEMENT
+
+- Place inside a glowing container
+- Add border light effect
+- Slight 3D feel
+
+---
+
+8. SPACING & LAYOUT
+
+- Proper padding between sections
+- Balanced vertical spacing
+- No cramped UI
+
+---
+
+9. ANIMATIONS
+
+- Smooth transitions
+- Button press scale effect
+- Glow pulse animation
+
+---
+
+FINAL RESULT:
+A complete premium mobile game home screen including:
+
+- Top header
+- Game board preview
+- Action buttons
+- Feature cards (Daily Reward, Spin Wheel)
+- Bottom navigation bar
+
+Make it look like a Play Store ready game.

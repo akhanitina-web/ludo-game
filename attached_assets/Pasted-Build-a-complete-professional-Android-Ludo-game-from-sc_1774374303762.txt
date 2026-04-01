@@ -1,0 +1,371 @@
+Build a complete professional Android Ludo game from scratch that is ready to publish on the Google Play Store. The app must be fully playable, optimized for mobile, and exportable as APK and AAB.
+
+IMPORTANT RULES
+
+• Do NOT use any previous code, templates, or projects.
+• Generate the entire project automatically from scratch.
+• Automatically generate all required assets such as sprites, icons, UI elements, sounds, and images.
+• The game must feel premium and polished similar to top Play Store Ludo games.
+
+APP NAME
+Royal Ludo Online
+
+PLATFORM
+Android Mobile Game
+
+GAME ENGINE
+Unity with C#
+
+MULTIPLAYER NETWORKING
+Use Photon PUN2 for multiplayer networking.
+
+Multiplayer features must include:
+
+• Global online matchmaking
+• Create private room
+• Join room using room code
+• Friend invite system
+• 2–4 players per match
+• Real-time synchronized gameplay
+• Turn-based logic synchronized across players
+• Reconnect system if player disconnects
+• Server controlled dice rolling
+• Basic anti-cheat validation
+
+GAME MODES
+
+1 Online Multiplayer
+Play against players worldwide.
+
+2 Private Room
+Create room and invite friends.
+
+3 Offline Mode
+Play against AI.
+
+4 Local Multiplayer
+Multiple players on the same device.
+
+AI SYSTEM
+
+Create intelligent AI opponents with three difficulty levels.
+
+Easy
+Medium
+Hard
+
+AI should be able to:
+
+• Choose optimal token moves
+• Capture opponent tokens
+• Avoid unsafe tiles
+• Move tokens strategically toward home
+
+GAMEPLAY RULES
+
+Implement official Ludo rules:
+
+• Dice roll required to release token from base
+• Rolling a 6 gives extra turn
+• Tokens move clockwise along board path
+• Safe zones cannot be captured
+• Capturing opponent token sends it back to base
+• Tokens must reach home path after full board loop
+• Player wins when all four tokens reach home
+
+BOARD AND TOKEN SYSTEM
+
+Generate a standard Ludo board.
+
+Board logic must include:
+
+• 52 path tiles
+• 4 home paths
+• Safe zones
+• Starting tiles
+• Token stacking support
+• Token capture logic
+• Home entry validation
+• Win detection
+
+Implement dice system:
+
+• Dice roll animation
+• Random number generation
+• Turn management
+• Extra turn on 6
+
+GRAPHICS AND ASSETS
+
+Automatically generate high-quality game assets including:
+
+Ludo board image
+Dice sprites (1 to 6)
+Token pieces for colors:
+
+Red
+Blue
+Green
+Yellow
+
+UI elements:
+
+Buttons
+Panels
+Coin icons
+Player avatar frames
+Dice button
+Turn indicator
+Lobby backgrounds
+
+All graphics must look modern and polished.
+
+ANIMATIONS
+
+Dice rolling animation
+Token movement animation
+Capture animation
+Victory celebration animation
+
+SOUND SYSTEM
+
+Dice roll sound
+Token movement sound
+Capture sound
+Victory sound
+Background music
+
+COIN ECONOMY SYSTEM
+
+Implement in-game currency.
+
+Players earn coins by:
+
+Winning matches
+Watching rewarded ads
+Daily login rewards
+Referral rewards
+
+Coins can be used for:
+
+Joining online matches
+Unlocking boards
+Buying avatars
+Buying dice skins
+
+PLAYER PROFILE SYSTEM
+
+Each player profile contains:
+
+Player name
+Avatar
+Coin balance
+Matches played
+Wins
+Win percentage
+
+Store data using Firebase Firestore.
+
+FIREBASE INTEGRATION
+
+Integrate Firebase services.
+
+Firebase Authentication
+
+• Google login
+• Guest login
+
+Firebase Firestore
+
+• Store player profiles
+• Store match history
+• Store leaderboards
+
+Firebase Analytics
+
+• Track gameplay events
+
+Firebase Cloud Messaging
+
+• Push notifications
+
+LEADERBOARD SYSTEM
+
+Create global leaderboard showing:
+
+Top players by wins
+Top players by coins
+Weekly ranking
+
+DAILY REWARD SYSTEM
+
+Implement 7-day login reward cycle.
+
+Rewards include coins and avatars.
+
+SPIN WHEEL REWARD
+
+Create spin-the-wheel reward feature.
+
+Possible rewards:
+
+Coins
+Extra spin
+Double coins
+Avatar unlock
+
+Players receive one free spin every 24 hours.
+
+REFERRAL SYSTEM
+
+Each player receives a referral code.
+
+When a new player joins using the code:
+
+Both players receive bonus coins.
+
+MONETIZATION
+
+Integrate Google AdMob.
+
+Include:
+
+Banner ads
+Interstitial ads
+Rewarded ads
+
+Ad placements:
+
+Banner on main menu
+Interstitial after match
+Rewarded ads for bonus coins
+
+Use placeholder IDs:
+
+ADMOB_APP_ID
+ADMOB_BANNER_ID
+ADMOB_INTERSTITIAL_ID
+ADMOB_REWARDED_ID
+
+STORE SYSTEM
+
+Create in-game store.
+
+Players can purchase:
+
+Avatars
+Dice skins
+Board themes
+
+All purchases done using coins.
+
+USER INTERFACE SCREENS
+
+Splash Screen
+Main Menu
+Lobby
+Matchmaking Screen
+Game Board Screen
+Result Screen
+Profile Screen
+Leaderboard Screen
+Store Screen
+Daily Reward Screen
+Spin Wheel Screen
+Settings Screen
+
+MAIN MENU BUTTONS
+
+Play Online
+Play Offline
+Private Room
+Leaderboard
+Store
+Profile
+Settings
+
+GAME SCREEN UI
+
+Ludo board
+Dice button
+Turn indicator
+Player panels
+Coin balance display
+Emoji chat
+
+PROJECT STRUCTURE
+
+Assets/
+
+Scripts
+Scenes
+Prefabs
+Sprites
+Animations
+Audio
+Networking
+Ads
+Firebase
+
+MAIN GAME SCRIPTS
+
+GameManager
+NetworkManager
+DiceManager
+TokenController
+AIController
+AdManager
+FirebaseManager
+CoinManager
+UIManager
+
+ANDROID CONFIGURATION
+
+Package name
+
+com.royalludo.online
+
+Minimum Android version
+
+Android 8
+
+Target SDK
+
+Latest Android SDK
+
+Include permissions:
+
+Internet
+Network state
+
+Include AndroidManifest configuration.
+
+PERFORMANCE OPTIMIZATION
+
+• Mobile optimized
+• Smooth animations
+• Memory efficient
+• Target 60 FPS
+
+PLAY STORE ASSETS
+
+Automatically generate:
+
+App icon
+Feature graphic
+Game logo
+Splash screen
+
+Include placeholders for:
+
+Privacy policy
+Terms of service
+
+BUILD OUTPUT
+
+Ensure the project builds successfully and exports:
+
+APK
+AAB
+
+The final result must be a complete professional Android Ludo game with multiplayer, Firebase backend, monetization, rewards systems, premium UI, and fully playable gameplay ready for Google Play Store deployment.

@@ -1,0 +1,388 @@
+You are a senior mobile game UI/UX designer and React Native developer working for a AAA mobile game studio.
+
+Redesign the MAIN LOBBY SCREEN UI of my mobile game “Ludo Nova Online” so it looks like a premium professional mobile game interface ready for Play Store release.
+
+The project uses React Native with Expo.
+
+Your task is to improve visual design, layout, spacing, and UI components only.
+Do NOT modify gameplay logic or navigation behavior.
+
+All existing features must remain functional.
+
+The UI must be original and professional, not copied from any existing game.
+
+---
+
+DESIGN GOAL
+
+The final UI should look like a high-quality casual mobile game lobby with:
+
+• premium visual hierarchy
+• smooth gradients
+• glowing accents
+• large touch-friendly buttons
+• balanced spacing
+• modern game UI style
+
+The interface must feel polished, modern, and production ready.
+
+---
+
+COLOR THEME
+
+Primary theme:
+
+Deep navy blue background
+
+Background gradient:
+#0a1f44 → #081633
+
+Panel gradient:
+#1f3c88 → #17306e
+
+Gold accent:
+#ffd700
+
+Secondary glow accent:
+#00d2ff
+
+Use smooth gradients instead of flat colors.
+
+Add soft glow and subtle shadows to UI panels.
+
+Avoid harsh or overly bright colors.
+
+---
+
+BACKGROUND
+
+Create a premium background with:
+
+Dark navy gradient.
+
+Add subtle low-opacity decorative elements:
+
+• dice outlines
+• ludo tokens
+• board grid shapes
+
+These must be very faint so they do not distract.
+
+Add a soft radial light glow behind the center board graphic.
+
+---
+
+SCREEN STRUCTURE (TOP → BOTTOM)
+
+1️⃣ Header Bar
+2️⃣ Title Section
+3️⃣ Decorative Board Illustration
+4️⃣ Game Mode Buttons
+5️⃣ Secondary Navigation Row
+6️⃣ Rewards Section
+7️⃣ Player Stats Section
+
+---
+
+HEADER BAR
+
+Layout:
+
+Left side:
+Player avatar circle
+
+Next to avatar:
+Player name text
+
+Right side:
+Coin counter
+Settings icon
+
+Coin display design:
+
+Rounded capsule container
+gold gradient background
+coin icon + number
+
+Settings icon:
+
+Circular button with glow effect.
+
+Spacing should feel balanced.
+
+---
+
+TITLE SECTION
+
+Centered section.
+
+Elements:
+
+Crown icon above title.
+
+Main title text:
+
+"LUDO NOVA"
+
+Style:
+
+Large bold font
+gold gradient text
+soft glow
+slight drop shadow
+
+Subtitle below:
+
+"ONLINE"
+
+Small uppercase text.
+
+Add a slow shine animation across the title.
+
+---
+
+CENTER VISUAL SECTION
+
+Place a decorative 3D Ludo board illustration below the title.
+
+This is visual only.
+
+Requirements:
+
+• slight 3D perspective
+• colored tokens placed on board corners
+• a dice cube placed near the board
+• soft glow around board edges
+
+Add subtle floating animation so the board gently moves.
+
+This becomes the visual centerpiece of the screen.
+
+---
+
+PRIMARY GAME MODE BUTTONS
+
+Create four large stacked buttons.
+
+Buttons:
+
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+
+Button layout:
+
+Icon on left
+Title text
+Subtitle text
+Arrow icon on right
+
+Button style:
+
+Large rounded rectangle
+border radius: 18px
+height: 70px
+padding: 16px horizontal
+
+Gradient background.
+
+Color scheme:
+
+Play Online → blue gradient
+VS AI → green gradient
+Local Multiplayer → orange gradient
+Private Room → red gradient
+
+Subtitles:
+
+Play Online
+"Match with players worldwide"
+
+VS AI
+"Challenge computer opponents"
+
+Local Multiplayer
+"Play with friends on one device"
+
+Private Room
+"Create or join with room code"
+
+Buttons should slightly scale up when pressed.
+
+---
+
+SECONDARY NAVIGATION ROW
+
+Below buttons create a horizontal navigation row.
+
+Items:
+
+Leaderboard
+Store
+Profile
+
+Design:
+
+Circular icon buttons with gold border.
+
+Label text below icon.
+
+Spacing must be evenly distributed.
+
+---
+
+REWARDS SECTION
+
+Create two large cards side-by-side.
+
+Left card:
+
+Daily Reward
+
+Design:
+
+gold/orange gradient
+gift box icon
+coins illustration
+small timer text
+
+Right card:
+
+Spin Wheel
+
+Blue gradient card.
+
+Wheel icon and coin graphics.
+
+Add soft glow and shadow.
+
+---
+
+PLAYER STATS SECTION
+
+Bottom row contains three stat blocks.
+
+Stats:
+
+Wins
+Matches
+Win Rate
+
+Card design:
+
+Small rounded rectangle panels.
+
+Dark blue background.
+
+Gold icon above stat.
+
+White number text.
+
+Example:
+
+Wins
+45
+
+Matches
+92
+
+Win Rate
+49%
+
+Cards should align horizontally.
+
+---
+
+TYPOGRAPHY
+
+Use modern rounded game fonts.
+
+Preferred fonts:
+
+Poppins
+Montserrat
+Nunito
+
+Font sizes:
+
+Title → 34px
+Button title → 16px
+Button subtitle → 12px
+Labels → 12px
+
+---
+
+ANIMATIONS
+
+Add subtle micro-animations:
+
+• crown shimmer
+• button press scale
+• coin sparkle when coins update
+• spin wheel slow rotation
+• reward card glow
+
+Animations must be smooth and lightweight.
+
+---
+
+MOBILE SAFE AREA
+
+Wrap UI in SafeAreaView.
+
+Ensure content does not overlap:
+
+• phone notch
+• status bar
+• bottom gesture area
+
+---
+
+COMPONENT STRUCTURE
+
+Use reusable React components.
+
+Create components:
+
+HeaderBar
+TitleSection
+BoardIllustration
+GameModeButton
+NavigationRow
+RewardCard
+StatsRow
+
+Use Flexbox layout.
+
+Keep styles organized using StyleSheet.
+
+---
+
+IMPORTANT
+
+Do NOT remove any existing features.
+
+Keep functionality for:
+
+Play Online
+VS AI
+Local Multiplayer
+Private Room
+Leaderboard
+Store
+Profile
+Daily Reward
+Spin Wheel
+Coin display
+Settings button
+
+Only improve visual layout and styling.
+
+---
+
+FINAL RESULT
+
+The final screen must look like a polished premium mobile game lobby ready for Play Store release.
+
+The design should feel modern, balanced, and visually engaging while remaining clean and easy to navigate.

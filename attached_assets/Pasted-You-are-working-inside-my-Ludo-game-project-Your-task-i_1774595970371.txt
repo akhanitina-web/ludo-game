@@ -1,0 +1,83 @@
+You are working inside my Ludo game project.
+
+Your task is to fix the main menu screen using the uploaded reference image.
+
+IMPORTANT RULES:
+
+• Remove the current generated background and UI layout completely
+• Delete the current board, crown, and background design
+• Do NOT redesign the UI
+• Use ONLY the uploaded reference image
+
+IMAGE HANDLING:
+
+The reference image contains a phone frame.
+
+• Crop the image to remove the outer phone frame
+• Keep only the inner game UI
+• Use that cropped image as the main menu background
+• The background must fit a portrait mobile screen
+• Scale properly for mobile resolution (1080×1920)
+
+MAIN MENU INTERACTION:
+
+Create transparent clickable UI areas exactly over the buttons visible in the image.
+
+Buttons must function exactly as follows:
+
+Play Online → open online matchmaking screen
+VS AI → start AI match
+Local Multiplayer → open local multiplayer mode
+Private Room → open room code / private room screen
+
+BOTTOM NAVIGATION:
+
+Create clickable areas for the bottom icons:
+
+Leaderboard → open leaderboard screen
+Store → open store screen
+Profile → open player profile screen
+
+REWARD SECTION:
+
+Make the reward area interactive:
+
+Daily Reward → open daily reward popup
+Spin Wheel → open spin wheel reward screen
+
+PLAYER STAT BAR:
+
+At the bottom display player stats:
+
+Wins
+Matches
+Win Rate
+
+These values must update dynamically from player data.
+
+MAIN MENU ANIMATIONS:
+
+Add subtle game-style animations:
+
+• soft glowing animation around the Ludo board
+• golden crown pulse glow
+• floating dice particle animation in the background
+• gentle shine animation across the title text
+• button press animation when clicked
+• small sparkle effects around the board
+
+SOUND EFFECTS:
+
+Add basic menu audio:
+
+• background menu music loop
+• button click sound
+• reward sound for daily reward
+
+PERFORMANCE RULES:
+
+• do not generate new graphics
+• do not change the UI layout
+• use the reference image as the visual design
+• only create interactive layers and animations on top of the image
+• ensure everything fits inside a mobile screen without scrolling

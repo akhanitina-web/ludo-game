@@ -1,0 +1,187 @@
+Fix Ludo game rendering, SafeArea layout, tokens visibility, dice placement, and UI polish WITHOUT changing main menu or board design.
+
+STRICT:
+- Do NOT modify main menu screen
+- Do NOT modify board asset/design
+- Only fix layout, tokens, dice, and UI polish
+
+================================
+1. FIX TOP CUT (SAFE AREA ISSUE)
+================================
+
+PROBLEM:
+UI is getting cut from top
+
+FIX:
+
+- Wrap all screens with SafeAreaView
+
+import { SafeAreaView } from 'react-native-safe-area-context';
+
+<SafeAreaView style={{ flex: 1 }}>
+  <View style={{ flex: 1 }}>
+    {/* existing UI */}
+  </View>
+</SafeAreaView>
+
+- Add paddingTop if needed
+
+================================
+2. FIX TOKENS (CRITICAL LOGIC + UI)
+================================
+
+PROBLEM:
+- Tokens only appear AFTER dice click ❌
+- Tokens look like small dots ❌
+
+FIX:
+
+A. ALWAYS RENDER TOKENS
+
+- Tokens must render immediately on game start
+- DO NOT depend on dice roll to render tokens
+
+B. INITIAL STATE
+
+Each player:
+- 4 tokens
+- All inside home/base at start
+
+C. DESIGN (MANDATORY)
+
+Replace dots with:
+
+<View style={{
+  width: 20,
+  height: 20,
+  borderRadius: 10,
+  backgroundColor: playerColor,
+  borderWidth: 2,
+  borderColor: '#fff',
+  shadowColor: '#000',
+  shadowOpacity: 0.3,
+  shadowRadius: 3,
+  elevation: 3
+}} />
+
+D. POSITIONING (VERY IMPORTANT)
+
+- Tokens must be CENTERED inside tiles
+- Use tile center calculation (not random offsets)
+
+- For home base:
+  place tokens inside 4 base circles properly
+
+================================
+3. FIX DICE SYSTEM (MAJOR UX FIX)
+================================
+
+PROBLEM:
+- Only 1 dice at bottom ❌
+
+FIX:
+
+- Remove bottom dice completely
+
+- Add dice INSIDE each player panel
+
+For each player:
+
+<View>
+  <Avatar />
+  <Dice />  ← HERE
+</View>
+
+RULE:
+- Only active player’s dice is clickable
+- Others are disabled
+
+STYLE:
+- Size: 55px
+- White cube, black dots
+- Shadow + rounded
+
+================================
+4. FIX GAME LAYOUT STRUCTURE
+================================
+
+Use THIS EXACT layout:
+
+<View style={{ flex: 1 }}>
+
+  {/* TOP PLAYERS */}
+  <View style={{ height: 100, flexDirection: 'row', justifyContent: 'space-between' }}>
+    {/* Player 1 & Player 2 */}
+  </View>
+
+  {/* BOARD */}
+  <View style={{
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center'
+  }}>
+    {/* Board (UNCHANGED) */}
+  </View>
+
+  {/* BOTTOM PLAYERS */}
+  <View style={{ height: 120 }}>
+    {/* Player 3 & Player 4 */}
+  </View>
+
+</View>
+
+================================
+5. FIX PLAYER PANELS (PREMIUM LOOK)
+================================
+
+Each player panel must have:
+
+- Avatar (circle, colored border)
+- Player name
+- Dice (inside panel)
+- Active highlight (glow or border)
+
+ACTIVE PLAYER:
+- Add bright border or glow
+
+================================
+6. BOARD AREA POLISH (NO DESIGN CHANGE)
+================================
+
+DO NOT change board
+
+ONLY:
+
+- Add glow around board:
+
+shadowColor: '#FFD700'
+shadowRadius: 10
+
+- Add gradient background behind board
+
+================================
+7. FIX VS AI / LOCAL SCREEN SPACING
+================================
+
+- Ensure proper spacing (padding: 16–20)
+- Buttons aligned properly
+- No UI cut
+
+================================
+EXPECTED RESULT
+================================
+
+- No top cut issue
+- Tokens visible immediately at start
+- Tokens look like real pieces (not dots)
+- Tokens properly aligned in base
+- Dice visible inside player panels (not bottom)
+- Game UI looks balanced and premium
+- Board unchanged but looks enhanced
+
+================================
+
+After fixing, confirm:
+- tokens render on load
+- dice moved to player panels
+- safe area fixed

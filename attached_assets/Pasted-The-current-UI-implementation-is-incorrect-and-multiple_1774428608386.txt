@@ -1,0 +1,142 @@
+The current UI implementation is incorrect and multiple fixes have been layered on top of each other.
+
+Do NOT patch the existing layout.
+
+Instead completely rebuild the Home Screen and Game Screen layout from scratch so it matches the specification exactly.
+
+---
+
+CRITICAL RULE
+
+Delete the existing layout containers and rebuild them cleanly.
+
+Do not reuse the previous board container or layout logic.
+
+---
+
+HOME SCREEN
+
+Use SafeAreaView as the root component.
+
+Structure:
+
+SafeAreaView
+ScrollView
+Logo (crown icon)
+Title "Ludo Nova"
+Player Card
+Game Mode Buttons
+Quick Navigation Icons
+Daily Reward Card
+Spin Wheel Card
+Stats Row
+
+Requirements:
+
+The crown logo must be fully visible and never overlap the phone notch.
+
+The bottom stats row must always remain visible.
+
+If the screen height is small allow scrolling instead of cutting content.
+
+---
+
+GAME SCREEN LAYOUT
+
+Completely rebuild the layout using flex.
+
+Structure:
+
+SafeAreaView
+
+Header (10% height)
+Pause button (left)
+"Roll the dice" text (center)
+Menu button (right)
+
+Board Area (70% height)
+Ludo Board
+
+Bottom Area (20% height)
+Player Panels
+Dice Button
+
+---
+
+BOARD IMPLEMENTATION
+
+Use the uploaded board image only.
+
+Rules:
+
+Board width must be 90–92% of screen width.
+
+Maintain square aspect ratio.
+
+Board container must have:
+
+backgroundColor: 'transparent'
+
+Remove any black container behind the board.
+
+The board should appear large and centered.
+
+---
+
+TOKENS
+
+Remove current token implementation.
+
+Recreate tokens using correct board grid coordinates.
+
+Token properties:
+
+Circular glossy tokens
+Colors:
+Red
+Blue
+Green
+Yellow
+
+Token size must be approximately 55–60% of the home circle size.
+
+Tokens must be centered inside their home circles.
+
+---
+
+DICE
+
+Dice must appear in the bottom-right corner above the safe area.
+
+Add roll animation:
+
+shake
+rotate
+bounce landing
+
+---
+
+PAUSE BUTTON
+
+Only ONE pause button should exist.
+
+Top-left corner.
+
+Remove duplicate pause icons.
+
+---
+
+FINAL CHECK
+
+Ensure the following:
+
+Crown logo fully visible
+Top safe area respected
+Bottom stats row visible
+Board fills most of screen
+Board has no black background
+Tokens correctly aligned
+Only one pause button
+Dice visible bottom-right
+Player panels visible
+Game layout uses 10% / 70% / 20% proportions

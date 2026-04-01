@@ -1,0 +1,165 @@
+Fix ALL token issues completely: color mismatch + incorrect positioning + visibility.
+
+IMPORTANT:
+
+- Modify existing code only
+- Do NOT change board design
+- Do NOT change game logic
+- Do NOT redesign UI
+- Only fix token system
+
+================================
+
+1. FIX TOKEN COLOR MAPPING (CRITICAL)
+   ================================
+
+PROBLEM:
+Tokens are appearing in wrong bases (blue in yellow, etc.)
+
+ROOT CAUSE:
+Index-based color assignment
+
+---
+
+FIX (MANDATORY)
+
+1. REMOVE any code like:
+   color = colors[index]
+
+2. DEFINE FIXED COLOR MAP:
+
+const PLAYER_COLORS = {
+red: "#FF3B30",
+green: "#34C759",
+yellow: "#FFCC00",
+blue: "#007AFF"
+};
+
+3. EACH PLAYER MUST HAVE FIXED COLOR:
+
+{
+id: "player1",
+color: "red"
+}
+
+4. EACH TOKEN MUST USE:
+
+token.color = player.color
+
+5. ENSURE BASE MAPPING IS EXACT:
+
+- Red → top-left
+- Green → top-right
+- Yellow → bottom-right
+- Blue → bottom-left
+
+6. ADD DEBUG CHECK:
+
+console.log("PLAYER:", player.color, "TOKEN:", token.color)
+
+They MUST match
+
+================================
+2. FIX TOKEN POSITIONING (CRITICAL)
+
+PROBLEM:
+Tokens are not centered in base circles
+
+CAUSE:
+Percentage-based positioning
+
+---
+
+FIX (MANDATORY)
+
+1. REMOVE ALL percentage positioning:
+
+DO NOT USE:
+top: "25%"
+left: "75%"
+
+---
+
+2. GET BOARD SIZE
+
+onLayout={(e) => {
+const { width } = e.nativeEvent.layout;
+setBoardSize(width);
+}}
+
+---
+
+3. DEFINE BASE OFFSETS (PERFECT ALIGNMENT)
+
+const baseOffsets = {
+red: [
+{ x: boardSize * 0.18, y: boardSize * 0.18 },
+{ x: boardSize * 0.32, y: boardSize * 0.18 },
+{ x: boardSize * 0.18, y: boardSize * 0.32 },
+{ x: boardSize * 0.32, y: boardSize * 0.32 },
+],
+
+green: [
+{ x: boardSize * 0.68, y: boardSize * 0.18 },
+{ x: boardSize * 0.82, y: boardSize * 0.18 },
+{ x: boardSize * 0.68, y: boardSize * 0.32 },
+{ x: boardSize * 0.82, y: boardSize * 0.32 },
+],
+
+yellow: [
+{ x: boardSize * 0.68, y: boardSize * 0.68 },
+{ x: boardSize * 0.82, y: boardSize * 0.68 },
+{ x: boardSize * 0.68, y: boardSize * 0.82 },
+{ x: boardSize * 0.82, y: boardSize * 0.82 },
+],
+
+blue: [
+{ x: boardSize * 0.18, y: boardSize * 0.68 },
+{ x: boardSize * 0.32, y: boardSize * 0.68 },
+{ x: boardSize * 0.18, y: boardSize * 0.82 },
+{ x: boardSize * 0.32, y: boardSize * 0.82 },
+]
+};
+
+---
+
+4. APPLY POSITION TO TOKENS
+
+For each token:
+
+position: "absolute",
+left: offset.x,
+top: offset.y,
+transform: [
+{ translateX: -10 },
+{ translateY: -10 }
+]
+
+---
+
+5. ENSURE TOKENS ALWAYS RENDER
+
+- Tokens must be visible from start
+- DO NOT wait for dice roll
+- Initial state = all tokens inside base
+
+================================
+EXPECTED RESULT
+
+- Correct colors in correct bases
+- Perfect 2x2 token alignment
+- Tokens centered inside circles
+- No overlap
+- No floating
+- Tokens visible immediately
+
+================================
+
+CONFIRM AFTER FIX:
+
+- Blue tokens only in blue base
+- Yellow tokens only in yellow base
+- Tokens perfectly aligned
+- Tokens visible before dice roll
+
+DO NOT MODIFY ANY OTHER UI OR GAME LOGIC

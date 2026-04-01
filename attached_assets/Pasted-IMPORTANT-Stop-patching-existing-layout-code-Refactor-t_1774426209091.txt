@@ -1,0 +1,211 @@
+IMPORTANT: Stop patching existing layout code.
+
+Refactor the entire mobile UI layout so the Ludo game works correctly on all phone screens.
+
+Fix both:
+
+1. Home screen layout
+2. Game screen layout
+
+Use proper safe-area padding so nothing is cut off.
+
+---
+
+HOME SCREEN FIX
+
+Current problem:
+The bottom section of the home screen is being cut off.
+
+Fix the home screen layout.
+
+Structure the screen like this:
+
+Top section (logo + title)
+
+Middle section (menu buttons)
+
+Bottom section (Daily Reward + Spin Wheel + stats row)
+
+Add safe area padding so the bottom UI is always visible.
+
+The bottom row must never be hidden behind the phone edge.
+
+Use safe-area view / bottom padding.
+
+Ensure these elements are fully visible:
+
+Daily Reward button
+Spin Wheel button
+Coins row / stats row
+
+The home screen must scroll if needed instead of cutting content.
+
+---
+
+GAME SCREEN LAYOUT
+
+Rebuild the game screen layout.
+
+Use this layout structure:
+
+Top area (8%)
+
+Header text:
+"Roll the dice!"
+
+Middle area (72%)
+
+Display the Ludo board.
+
+Bottom area (20%)
+
+Player panels + dice.
+
+Nothing should be cut by the screen edge.
+
+Add safe area padding.
+
+---
+
+BOARD
+
+Use the uploaded board image only.
+
+Do NOT generate a board with code.
+
+Do NOT draw the board using canvas.
+
+Display the board exactly as the image.
+
+Board rules:
+
+Board width = 92% of screen width.
+
+Maintain square aspect ratio.
+
+Board must be centered.
+
+Remove any extra containers or black boxes around the board.
+
+The board must appear large and dominant like a professional mobile Ludo game.
+
+---
+
+TOKENS
+
+Replace the current token implementation.
+
+Tokens must be glossy circular pieces.
+
+Colors:
+
+Red
+Blue
+Green
+Yellow
+
+Token size must fit inside the home circles.
+
+Token diameter ≈ 60% of the circle slot.
+
+Add animations:
+
+Smooth token movement
+Small bounce when landing
+Capture animation returning token to home
+
+Highlight playable tokens with glow.
+
+---
+
+DICE
+
+Create an animated dice component.
+
+Dice location:
+
+Bottom-right corner inside safe area.
+
+Dice animation:
+
+Shake
+Roll rotation
+Bounce landing
+
+Dice must display the correct number rolled.
+
+---
+
+COIN SYSTEM
+
+Add a persistent coin system.
+
+Coins are earned from:
+
+Winning matches
+Daily reward
+Spin wheel
+
+Coins must be saved in persistent storage.
+
+---
+
+ADMOB
+
+Integrate AdMob.
+
+Ad types:
+
+Rewarded ad → extra coins
+Interstitial ad → after match
+
+Use test IDs for development.
+
+---
+
+MULTIPLAYER
+
+Implement multiplayer.
+
+Use Photon or WebSocket.
+
+Matchmaking:
+
+Quick match
+Private room code
+
+If no player joins within 10 seconds:
+
+Spawn AI opponent.
+
+---
+
+ANTI-CHEAT
+
+Prevent cheating.
+
+Dice results must be generated server-side.
+
+Validate game state.
+
+Prevent manipulation of:
+
+Coins
+Dice values
+Token movement
+
+---
+
+FINAL CHECK
+
+Before finishing verify:
+
+Home screen bottom UI visible
+Board centered and large
+Board image used correctly
+Tokens aligned with board
+Dice bottom-right
+Animations smooth
+Coins saving correctly
+AdMob integrated
+Multiplayer working

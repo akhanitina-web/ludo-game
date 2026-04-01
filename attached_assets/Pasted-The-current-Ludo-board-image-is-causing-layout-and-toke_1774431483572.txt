@@ -1,0 +1,97 @@
+The current Ludo board image is causing layout and token alignment problems.
+
+Instead of resizing the existing board image, rebuild the board system using the current board image only as a visual reference.
+
+DO NOT scale or stretch the current board asset.
+
+---
+
+STEP 1 — CREATE A NEW BOARD
+
+Create a new clean board image programmatically based on the reference board.
+
+Requirements:
+
+• Perfect square board
+• No outer margins
+• No black padding
+• No shadows outside the frame
+• Transparent background
+• Exact 15x15 grid
+
+Board style should match the reference visually:
+
+• Gold border
+• Red / Green / Yellow / Blue quadrants
+• Center triangle star
+• Home circles with 4 token slots
+• Colored paths to center
+
+---
+
+STEP 2 — BOARD SIZE
+
+Board must scale dynamically based on device width.
+
+Rules:
+
+boardSize = screenWidth * 0.92
+
+Board container must be square.
+
+Remove any background color behind the board.
+
+The board must appear floating on the blue background with no black box.
+
+---
+
+STEP 3 — TOKEN SYSTEM
+
+Do NOT place tokens manually.
+
+Tokens must be positioned using board grid coordinates.
+
+Use the 15x15 board grid to calculate token positions.
+
+Each token must sit exactly centered inside the home circle slot.
+
+Token size:
+
+tokenSize = boardCellSize * 0.6
+
+---
+
+STEP 4 — BOARD LAYOUT
+
+Game screen layout must stay:
+
+Header: 10%
+Board area: 70%
+Bottom UI: 20%
+
+Board must be vertically centered inside the board area.
+
+---
+
+STEP 5 — REMOVE OLD BOARD CODE
+
+Delete any old board wrapper, scaling logic, or padding logic.
+
+Remove any dark container behind the board.
+
+---
+
+STEP 6 — FINAL VALIDATION
+
+Ensure the following visually:
+
+• Board fills most of the center area
+• Board has no black background box
+• Tokens sit perfectly inside home circles
+• Board remains perfectly square on all devices
+• Dice stays bottom right
+• Player panel bottom left
+
+Do not use the existing board image for layout scaling.
+
+Only use it as a visual reference to recreate the board correctly.
